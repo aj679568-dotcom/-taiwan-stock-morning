@@ -1,5 +1,659 @@
 [
   {
+    "date": "2026-12-30",
+    "tone": "中性",
+    "attentionCount": 6,
+    "headline": "台股昨日飆904點收復38K與月線，隔夜半導體走弱與台指期夜盤翻黑成為今日新聞焦點。",
+    "briefing": {
+      "coverageLabel": "涵蓋前一晚至 2026-12-30 07:32 的公開新聞",
+      "date": "2026-12-30",
+      "generatedAt": "2026-12-29T23:35:27.193Z",
+      "headline": "台股昨日飆904點收復38K與月線，隔夜半導體走弱與台指期夜盤翻黑成為今日新聞焦點。",
+      "marketOpen": true,
+      "overnight": [
+        {
+          "asOf": "2026-12-29T23:30:36.000Z",
+          "change": "-1.56%",
+          "label": "台積電 ADR (TSM)",
+          "url": "https://finnhub.io/?q=%22TSM%22",
+          "value": "342.59 USD"
+        },
+        {
+          "asOf": "2026-12-29T23:30:36.000Z",
+          "change": "-1.85%",
+          "label": "費半 ETF (SOXX)",
+          "url": "https://finnhub.io/?q=%22SOXX%22",
+          "value": "139.97 USD"
+        },
+        {
+          "asOf": "2026-12-29T23:31:35.000Z",
+          "change": "-0.58%",
+          "label": "那斯達克100 ETF (QQQ)",
+          "url": "https://finnhub.io/?q=%22QQQ%22",
+          "value": "674.72 USD"
+        },
+        {
+          "asOf": "2026-12-29T23:31:35.000Z",
+          "change": "-0.31%",
+          "label": "S&P 500 ETF (SPY)",
+          "url": "https://finnhub.io/?q=%22SPY%22",
+          "value": "736.27 USD"
+        },
+        {
+          "asOf": "2026-12-29T23:31:35.000Z",
+          "change": "-1.45%",
+          "label": "黃金 ETF (GLD)",
+          "url": "https://finnhub.io/?q=%22GLD%22",
+          "value": "324.24 USD"
+        },
+        {
+          "asOf": "2026-12-29T23:30:36.000Z",
+          "change": "-1.75%",
+          "label": "原油 ETF (USO)",
+          "url": "https://finnhub.io/?q=%22USO%22",
+          "value": "133.13 USD"
+        },
+        {
+          "asOf": "",
+          "change": "",
+          "label": "台積電ADR與費半ETF",
+          "url": null,
+          "value": "隔夜行情顯示台積電ADR報342.59美元、跌1.56%，費半ETF（SOXX）報139.97美元、跌1.85%。"
+        },
+        {
+          "asOf": "",
+          "change": "",
+          "label": "美股ETF",
+          "url": null,
+          "value": "那斯達克100 ETF（QQQ）報674.72美元、跌0.58%，S&P 500 ETF（SPY）報736.27美元、跌0.31%。"
+        },
+        {
+          "asOf": "",
+          "change": "",
+          "label": "台指期夜盤",
+          "url": "https://www.chinatimes.com/realtimenews/20261229004726-260410",
+          "value": "報導指台指期夜盤一度觸及39,303點，隨後翻黑下探38,771點、跌308點並失守39K，費城半導體指數早盤一度跌逾1%。"
+        },
+        {
+          "asOf": "",
+          "change": "",
+          "label": "黃金與原油ETF",
+          "url": null,
+          "value": "黃金ETF（GLD）報324.24美元、跌1.45%，原油ETF（USO）報133.13美元、跌1.75%。"
+        },
+        {
+          "asOf": "",
+          "change": "",
+          "label": "國際事件",
+          "url": "https://stock.setn.com/news/1963650",
+          "value": "新聞持續關注美國與古巴衝突、晶片管制法案將上路，以及中國是否祭出反制。"
+        }
+      ],
+      "sourceStatus": [
+        {
+          "name": "新聞搜尋（中央社、經濟日報等）",
+          "note": "6/6 組查詢成功，共 25 篇",
+          "ok": true
+        },
+        {
+          "name": "證交所 TWSE 公告",
+          "note": "取得 8 則",
+          "ok": true
+        },
+        {
+          "name": "隔夜行情（ADR/美股 ETF）",
+          "note": "取得 6/6 項",
+          "ok": true
+        }
+      ],
+      "tone": "中性",
+      "toneReason": "台股29日大漲904.10點收38,774.44點，三大法人同步買超、外資連4買，顯示昨日買盤強勁；但隔夜台積電ADR跌1.56%、費半ETF跌1.85%，台指期夜盤翻黑挫逾300點，且新聞提及台指期淨空單再破10萬口與晶片管制、地緣風險，故氣氛以中性看待。"
+    },
+    "candidates": [
+      {
+        "catalyst": "台股29日反彈中台積電上漲20元收2,140元、漲0.94%，被多家報導列為電子權值股領軍個股；隔夜ADR行情則下跌1.56%。",
+        "evidence": [
+          {
+            "source": "www.cna.com.tw",
+            "title": "台股反彈904點收38774點　PCB與CPO多檔漲停 | 證券 | 中央社 CNA",
+            "url": "https://www.cna.com.tw/news/afe/202612290142.aspx"
+          },
+          {
+            "source": "news.tvbs.com.tw",
+            "title": "台股收盤／漲逾900點收復月線！台積電漲20元　成交量縮5271億",
+            "url": "https://news.tvbs.com.tw/money/4071937"
+          },
+          {
+            "source": "stock.setn.com",
+            "title": "快訊／美股開盤費半、那指、台積電ADR小跌　台指期夜盤39K拉鋸戰 | 三立iNEWS | 三立新聞網 SETN.COM",
+            "url": "https://stock.setn.com/news/1963650"
+          }
+        ],
+        "kind": "watch",
+        "name": "台積電",
+        "risks": "新聞提及晶片出口管制法案將生效、地緣風險升溫，且有報導傳出台積電等被勒索駭客盯上；隔夜ADR與費半ETF亦走弱。",
+        "score": 88,
+        "scoreFactors": [
+          {
+            "label": "新聞強度",
+            "points": 30
+          },
+          {
+            "label": "來源家數",
+            "points": 25
+          },
+          {
+            "label": "族群熱度",
+            "points": 18
+          },
+          {
+            "label": "法人動向",
+            "points": 15
+          }
+        ],
+        "sector": "半導體",
+        "ticker": "2330",
+        "watch": "留意晶片管制後續消息、ADR與半導體族群報導，以及法人買賣超是否延續昨日方向。",
+        "why": "它同時出現在收盤、開盤權值股與美股ADR報導中，是昨日反彈與隔夜半導體走弱兩條新聞線的交集。"
+      },
+      {
+        "catalyst": "聯發科29日上漲200元收3,675元、漲5.76%，為主要權值股中漲幅突出者。",
+        "evidence": [
+          {
+            "source": "www.cna.com.tw",
+            "title": "台股反彈904點收38774點　PCB與CPO多檔漲停 | 證券 | 中央社 CNA",
+            "url": "https://www.cna.com.tw/news/afe/202612290142.aspx"
+          },
+          {
+            "source": "inews.setn.com",
+            "title": "【收盤】台股大漲904點！站回38K關卡　向上挑戰月線 | 三立iNEWS | 三立新聞網 SETN.COM",
+            "url": "https://inews.setn.com/news/1963365"
+          }
+        ],
+        "kind": "watch",
+        "name": "聯發科",
+        "risks": "前一交易日相關盤勢回顧提及聯發科下跌1.14%，且晶片管制與年底量能偏低仍是報導中的不確定因素。",
+        "score": 82,
+        "scoreFactors": [
+          {
+            "label": "新聞強度",
+            "points": 28
+          },
+          {
+            "label": "來源家數",
+            "points": 20
+          },
+          {
+            "label": "族群熱度",
+            "points": 20
+          },
+          {
+            "label": "法人動向",
+            "points": 14
+          }
+        ],
+        "sector": "半導體",
+        "ticker": "2454",
+        "watch": "留意權值股與半導體族群後續報導、法人動向，以及晶片管制消息變化。",
+        "why": "多家收盤報導將它與台積電、台達電並列為帶動指數反攻的電子權值股，新聞能見度高。"
+      },
+      {
+        "catalyst": "外資29日買超聯電約1.97萬張，為外資買超個股前段並被多家法人動向報導點名。",
+        "evidence": [
+          {
+            "source": "finance.ettoday.net",
+            "title": "外資連4買今砸224億！狂掃聯電近2萬張　進出10大一次看 | ETtoday財經雲 | ETtoday新聞雲",
+            "url": "https://finance.ettoday.net/news/3296660"
+          },
+          {
+            "source": "www.cna.com.tw",
+            "title": "外資連4買加碼台股224億　買超ETF與電子股 | 證券 | 中央社 CNA",
+            "url": "https://www.cna.com.tw/news/afe/202612290253.aspx"
+          },
+          {
+            "source": "newtalk.tw",
+            "title": "外資連4買砸近600億、助台股重返38K 台指期淨空單卻再破10萬口 | Newtalk新聞",
+            "url": "https://newtalk.tw/news/view/2026-12-29/1079324"
+          }
+        ],
+        "kind": "watch",
+        "name": "聯電",
+        "risks": "另有報導指出台指期淨空單再破10萬口，顯示期貨籌碼仍有避險或空方部位；隔夜費半ETF亦下跌1.85%。",
+        "score": 80,
+        "scoreFactors": [
+          {
+            "label": "新聞強度",
+            "points": 26
+          },
+          {
+            "label": "來源家數",
+            "points": 22
+          },
+          {
+            "label": "族群熱度",
+            "points": 16
+          },
+          {
+            "label": "法人動向",
+            "points": 16
+          }
+        ],
+        "sector": "半導體",
+        "ticker": "2303",
+        "watch": "留意今日法人買賣超後續統計與半導體族群新聞是否延續昨日買盤敘事。",
+        "why": "在外資連4買的背景下，聯電成為法人買盤最明確的個股焦點之一。"
+      },
+      {
+        "catalyst": "欣興29日收漲停608元，PCB與ABF載板族群被報導為盤面強勢主軸之一。",
+        "evidence": [
+          {
+            "source": "www.cna.com.tw",
+            "title": "台股反彈904點收38774點　PCB與CPO多檔漲停 | 證券 | 中央社 CNA",
+            "url": "https://www.cna.com.tw/news/afe/202612290142.aspx"
+          },
+          {
+            "source": "inews.setn.com",
+            "title": "【收盤】台股大漲904點！站回38K關卡　向上挑戰月線 | 三立iNEWS | 三立新聞網 SETN.COM",
+            "url": "https://inews.setn.com/news/1963365"
+          },
+          {
+            "source": "money.udn.com",
+            "title": "台股開高一度漲逾500點！台積電領軍五大權值股反攻 信驊觸及萬元關卡 | 市場焦點 | 證券 | 經濟日報",
+            "url": "https://money.udn.com/money/story/5607/9967674"
+          }
+        ],
+        "kind": "watch",
+        "name": "欣興",
+        "risks": "專家看盤提醒漲勢有集中現象，且年底市場量能偏低，族群續航仍待後續報導驗證。",
+        "score": 78,
+        "scoreFactors": [
+          {
+            "label": "新聞強度",
+            "points": 27
+          },
+          {
+            "label": "來源家數",
+            "points": 18
+          },
+          {
+            "label": "族群熱度",
+            "points": 20
+          },
+          {
+            "label": "法人動向",
+            "points": 13
+          }
+        ],
+        "sector": "PCB/載板",
+        "ticker": "3037",
+        "watch": "留意PCB、CPO與載板族群今日量價及法人動向報導。",
+        "why": "它同時出現在PCB漲停潮與開盤強勢股名單中，代表昨日中小型與載板族群的熱度。"
+      },
+      {
+        "catalyst": "台達電29日上漲55元收1,100元、漲5.26%，被列為領軍反攻的主要權值股。",
+        "evidence": [
+          {
+            "source": "www.cna.com.tw",
+            "title": "台股反彈904點收38774點　PCB與CPO多檔漲停 | 證券 | 中央社 CNA",
+            "url": "https://www.cna.com.tw/news/afe/202612290142.aspx"
+          },
+          {
+            "source": "news.tvbs.com.tw",
+            "title": "台股收盤／漲逾900點收復月線！台積電漲20元　成交量縮5271億",
+            "url": "https://news.tvbs.com.tw/money/4071937"
+          }
+        ],
+        "kind": "watch",
+        "name": "台達電",
+        "risks": "報導提及八大官股逢高調節電子股，電子族群籌碼方向並非一致；隔夜科技與半導體ETF亦走弱。",
+        "score": 76,
+        "scoreFactors": [
+          {
+            "label": "新聞強度",
+            "points": 25
+          },
+          {
+            "label": "來源家數",
+            "points": 20
+          },
+          {
+            "label": "族群熱度",
+            "points": 18
+          },
+          {
+            "label": "法人動向",
+            "points": 13
+          }
+        ],
+        "sector": "電子",
+        "ticker": "2308",
+        "watch": "留意電子權值股後續表現報導與官股、法人籌碼變化。",
+        "why": "它在多家收盤與開盤報導中反覆出現，且漲幅明顯高於大盤。"
+      },
+      {
+        "catalyst": "鴻海29日上漲6元收229元、漲2.69%，外資買超約1.17萬張並列入買超前段。",
+        "evidence": [
+          {
+            "source": "www.cna.com.tw",
+            "title": "台股反彈904點收38774點　PCB與CPO多檔漲停 | 證券 | 中央社 CNA",
+            "url": "https://www.cna.com.tw/news/afe/202612290142.aspx"
+          },
+          {
+            "source": "finance.ettoday.net",
+            "title": "外資連4買今砸224億！狂掃聯電近2萬張　進出10大一次看 | ETtoday財經雲 | ETtoday新聞雲",
+            "url": "https://finance.ettoday.net/news/3296660"
+          }
+        ],
+        "kind": "watch",
+        "name": "鴻海",
+        "risks": "官股逢高調節電子與台指期淨空單偏高，仍是報導中與多方買盤並存的反方籌碼訊號。",
+        "score": 74,
+        "scoreFactors": [
+          {
+            "label": "新聞強度",
+            "points": 24
+          },
+          {
+            "label": "來源家數",
+            "points": 20
+          },
+          {
+            "label": "族群熱度",
+            "points": 15
+          },
+          {
+            "label": "法人動向",
+            "points": 15
+          }
+        ],
+        "sector": "電子",
+        "ticker": "2317",
+        "watch": "留意法人買賣超、電子權值股族群與台指期籌碼後續報導。",
+        "why": "它兼具權值股上漲與外資買超兩項新聞訊號，曝光度高於一般電子股。"
+      },
+      {
+        "catalyst": "在大盤大漲904點當日，華航遭外資賣超9,711張，居外資賣超首位。",
+        "evidence": [
+          {
+            "source": "www.cna.com.tw",
+            "title": "外資連4買加碼台股224億　買超ETF與電子股 | 證券 | 中央社 CNA",
+            "url": "https://www.cna.com.tw/news/afe/202612290253.aspx"
+          },
+          {
+            "source": "finance.ettoday.net",
+            "title": "外資連4買今砸224億！狂掃聯電近2萬張　進出10大一次看 | ETtoday財經雲 | ETtoday新聞雲",
+            "url": "https://finance.ettoday.net/news/3296660"
+          }
+        ],
+        "kind": "avoid",
+        "name": "華航",
+        "risks": "外資賣超居首顯示籌碼面相對弱勢，後續是否延續仍需觀察法人統計。",
+        "score": 65,
+        "scoreFactors": [
+          {
+            "label": "新聞強度",
+            "points": 20
+          },
+          {
+            "label": "來源家數",
+            "points": 15
+          },
+          {
+            "label": "負面訊號",
+            "points": 20
+          },
+          {
+            "label": "法人動向",
+            "points": 10
+          }
+        ],
+        "sector": "航運",
+        "ticker": "2610",
+        "watch": "留意今日法人賣超名單與航運族群相關新聞後續。",
+        "why": "它與整體法人買超方向相反，成為法人動向報導中最突出的賣超個股。"
+      },
+      {
+        "catalyst": "彰銀29日遭外資賣超6,236張，居外資賣超第二名。",
+        "evidence": [
+          {
+            "source": "www.cna.com.tw",
+            "title": "外資連4買加碼台股224億　買超ETF與電子股 | 證券 | 中央社 CNA",
+            "url": "https://www.cna.com.tw/news/afe/202612290253.aspx"
+          },
+          {
+            "source": "finance.ettoday.net",
+            "title": "外資連4買今砸224億！狂掃聯電近2萬張　進出10大一次看 | ETtoday財經雲 | ETtoday新聞雲",
+            "url": "https://finance.ettoday.net/news/3296660"
+          }
+        ],
+        "kind": "avoid",
+        "name": "彰銀",
+        "risks": "外資賣超集中於個股，且官股低接金融的報導顯示金融股籌碼方向並不一致。",
+        "score": 58,
+        "scoreFactors": [
+          {
+            "label": "新聞強度",
+            "points": 18
+          },
+          {
+            "label": "來源家數",
+            "points": 15
+          },
+          {
+            "label": "負面訊號",
+            "points": 15
+          },
+          {
+            "label": "法人動向",
+            "points": 10
+          }
+        ],
+        "sector": "金融",
+        "ticker": "2801",
+        "watch": "留意金融股法人買賣超與官股動向後續報導。",
+        "why": "金融類股指數當日上漲1.5%，但彰銀仍列外資賣超前段，形成族群與個股籌碼落差。"
+      }
+    ],
+    "news": [
+      {
+        "category": "電子",
+        "publishedLabel": "23 小時前",
+        "sourceCount": 5,
+        "sourceName": "www.cna.com.tw",
+        "summary": "台股29日上漲904.10點收38,774.44點，成交值5,271.72億元，電子與金融類股同步上漲。PCB與CPO概念股多檔漲停，景碩、欣興、南電均收漲停。",
+        "tickers": [
+          "2330",
+          "2454",
+          "2308",
+          "2317",
+          "3037"
+        ],
+        "title": "台股反彈904點收38774點　PCB與CPO多檔漲停 | 證券 | 中央社 CNA",
+        "url": "https://www.cna.com.tw/news/afe/202612290142.aspx"
+      },
+      {
+        "category": "法人動向",
+        "publishedLabel": "23 小時前",
+        "sourceCount": 4,
+        "sourceName": "www.cna.com.tw",
+        "summary": "三大法人29日合計買超約378.41億元，外資連續第4個交易日買超並加碼224.44億元。外資買超前段包括主動式ETF、聯電與鴻海，賣超則以華航最多。",
+        "tickers": [
+          "2303",
+          "2880",
+          "2317",
+          "2610",
+          "2801"
+        ],
+        "title": "外資連4買加碼台股224億　買超ETF與電子股 | 證券 | 中央社 CNA",
+        "url": "https://www.cna.com.tw/news/afe/202612290253.aspx"
+      },
+      {
+        "category": "其他",
+        "publishedLabel": "23 小時前",
+        "sourceCount": 2,
+        "sourceName": "www.chinatimes.com",
+        "summary": "台股29日收復月線與38K後，台指期夜盤由高檔翻黑，一度下跌308點。報導同時指出美股早盤主要指數走低，費城半導體指數一度下挫逾1%。",
+        "tickers": [],
+        "title": "快訊》台指期夜盤翻黑挫逾300點 失守39K 費半走跌1％",
+        "url": "https://www.chinatimes.com/realtimenews/20261229004726-260410"
+      },
+      {
+        "category": "其他",
+        "publishedLabel": "23 小時前",
+        "sourceCount": 1,
+        "sourceName": "www.setn.com",
+        "summary": "分析師認為晶片管制與古巴事件偏向短線波動，台股多數利空已反映，但元旦連假前仍有賣壓、本週可能區間震盪。報導並提及台灣時間12月31日的FOMC會議紀錄是後續關注事件。",
+        "tickers": [],
+        "title": "多數利空已消化？台股飆904點　分析師曝「攻上40K關鍵日」 | 財經 | 三立新聞網 SETN.COM",
+        "url": "https://www.setn.com/ampnews/1963478"
+      },
+      {
+        "category": "法人動向",
+        "publishedLabel": "23 小時前",
+        "sourceCount": 1,
+        "sourceName": "wantrich.chinatimes.com",
+        "summary": "報導指出外資與投信買盤集中電子權值股，八大官股則逢高調節電子、轉向低接金融與傳產。金融股占官股買超前十名半數席次，形成籌碼面不同方向。",
+        "tickers": [],
+        "title": "高檔獲利了結？8大官股狂砍「電子五虎」回收銀彈 又轉身低接5檔金融 - 上市櫃 - 旺得富理財網",
+        "url": "https://wantrich.chinatimes.com/news/20261229900557-420101"
+      },
+      {
+        "category": "半導體/AI",
+        "publishedLabel": "23 小時前",
+        "sourceCount": 3,
+        "sourceName": "www.cna.com.tw",
+        "summary": "美股28日三大指數收低，但費城半導體指數由跌轉漲0.84%，台積電ADR微跌0.02%。當時台指期夜盤上漲644點，投顧關注台股反彈力道。",
+        "tickers": [
+          "2330"
+        ],
+        "title": "費半漲0.84%台指期夜盤揚　投顧：台股觀察反彈力道 | 證券 | 中央社 CNA",
+        "url": "https://www.cna.com.tw/news/afe/202612290016.aspx"
+      },
+      {
+        "category": "半導體/AI",
+        "publishedLabel": "23 小時前",
+        "sourceCount": 1,
+        "sourceName": "money.udn.com",
+        "summary": "台股29日開盤上漲359.99點，五大權值股聯袂走揚，信驊強彈逾4%並觸及萬元關卡。欣興、台光電、創意、川湖與聯電等個股亦被點名走強。",
+        "tickers": [
+          "2330",
+          "5274",
+          "3037",
+          "2383",
+          "3443",
+          "2059",
+          "2303",
+          "2454",
+          "2308",
+          "2317",
+          "3711"
+        ],
+        "title": "台股開高一度漲逾500點！台積電領軍五大權值股反攻 信驊觸及萬元關卡 | 市場焦點 | 證券 | 經濟日報",
+        "url": "https://money.udn.com/money/story/5607/9967674"
+      },
+      {
+        "category": "電子",
+        "publishedLabel": "2026-12-29",
+        "sourceCount": 1,
+        "sourceName": "newtalk.tw",
+        "summary": "分析師指出半導體利空不跌帶動台指期夜盤與電子權值股回穩，但提醒漲勢有集中現象。報導並列出低軌衛星、機器人、量子安全與工業電腦等族群的盤面表現。",
+        "tickers": [],
+        "title": "專家看盤》台股強彈逾700點別只看指數！漲勢集中現象 反攻關鍵來了 | Newtalk新聞",
+        "url": "https://newtalk.tw/news/view/2026-12-29/1079205"
+      },
+      {
+        "category": "政策/法說/財報",
+        "publishedLabel": "23 小時前",
+        "sourceCount": 1,
+        "sourceName": "www.capitalfutures.com.tw",
+        "summary": "群益回顧前一交易日指出，晶片出口管制法案與升息預期壓抑盤勢，台股高低震盪逾千點後收跌169.68點。CES 2027題材則帶動機器人族群逆勢走強，和大與羅昇亮燈漲停。",
+        "tickers": [
+          "2330",
+          "2308",
+          "2454",
+          "1536",
+          "8374"
+        ],
+        "title": "晶片管制壓盤，台積電力守平盤，台股失守 3.8 萬點。【群益獨家觀點】",
+        "url": "https://www.capitalfutures.com.tw/zh-tw/research/reportsarticle?contentid=c26122900193"
+      },
+      {
+        "category": "其他",
+        "publishedLabel": "2026-12-29",
+        "sourceCount": 1,
+        "sourceName": "證交所 TWSE",
+        "summary": "證交所公告，上市審議委員會已審議通過TLC BioSciences Corp.初次申請股票第一上市案。",
+        "tickers": [],
+        "title": "臺灣證券交易所有價證券上市審議委員會審議通過TLC BioSciences Corp.初次申請股票第一上市案",
+        "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2c1711cd30190"
+      },
+      {
+        "category": "其他",
+        "publishedLabel": "2026-12-29",
+        "sourceCount": 1,
+        "sourceName": "證交所 TWSE",
+        "summary": "證交所公告，合一生技與震南鐵線於115年12月29日送件申請股票上市。",
+        "tickers": [],
+        "title": "合一生技(股)公司及震南鐵線(股)公司於115年12月29日送件申請股票上市",
+        "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2c14bd5bb018c"
+      },
+      {
+        "category": "其他",
+        "publishedLabel": "2026-12-29",
+        "sourceCount": 1,
+        "sourceName": "證交所 TWSE",
+        "summary": "證交所公告，碩通散熱於115年12月29日送件申請股票於臺灣創新板上市。",
+        "tickers": [],
+        "title": "碩通散熱(股)公司於115年12月29日送件申請股票於臺灣創新板(tib-創)上市",
+        "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2c11bea000188"
+      },
+      {
+        "category": "其他",
+        "publishedLabel": "2026-12-29",
+        "sourceCount": 1,
+        "sourceName": "證交所 TWSE",
+        "summary": "證交所公告，宇越生醫科技於115年12月29日送件申請股票於臺灣創新板上市。",
+        "tickers": [],
+        "title": "宇越生醫科技(股)公司於115年12月29日送件申請股票於臺灣創新板 (tib-創)上市",
+        "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2c11378310183"
+      },
+      {
+        "category": "電子",
+        "publishedLabel": "2026-12-29",
+        "sourceCount": 1,
+        "sourceName": "證交所 TWSE",
+        "summary": "證交所公告，超秦採競價拍賣方式辦理承銷，已於12月29日順利完成。",
+        "tickers": [
+          "8345"
+        ],
+        "title": "超秦(證券代號：8345)採競價拍賣方式辦理承銷，於今(12/29)日順利完成",
+        "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2c0e1b67c017f"
+      },
+      {
+        "category": "法人動向",
+        "publishedLabel": "2026-12-28",
+        "sourceCount": 1,
+        "sourceName": "證交所 TWSE",
+        "summary": "證交所統計上週外資在集中市場買超704.85億元，買超華南金50.35萬張最多。同一期間外資賣超台塑化9.57萬張最多。",
+        "tickers": [
+          "2880"
+        ],
+        "title": "上週外資在集中市場買超704.85億元，買超華南金50.35萬張最多，另賣超台塑化9.57萬張最多",
+        "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2bb409f160163"
+      },
+      {
+        "category": "政策/法說/財報",
+        "publishedLabel": "2026-12-28",
+        "sourceCount": 1,
+        "sourceName": "證交所 TWSE",
+        "summary": "證交所公告，115年下半年度臺灣創新板公司法人說明會已圓滿落幕，主題聚焦多元技術與市場拓展。",
+        "tickers": [],
+        "title": "「創新引領未來：多元技術與市場拓展之路」115年下半年度臺灣創新板（tib-創）公司法人說明會圓滿落幕",
+        "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2bc104e72016b"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "tone": "偏多",
     "attentionCount": 6,
