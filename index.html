@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="app-version" content="2026-12-29.1">
+<title>台股晨間新聞</title>
+<meta name="description" content="每天早上 7:00 台股新聞簡報與值得關注觀察名單">
+<meta name="theme-color" content="#0b0f14">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="台股晨報">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<style>
+:root{
+  --bg:#0b0f14;--bg2:#10161f;--card:#141c27;--card2:#182231;--line:#243144;
+  --text:#e8eef6;--muted:#93a4ba;--accent:#f5b544;--up:#f0524f;--down:#2fbf71;
+  --chip:#1c2838;--shadow:0 10px 30px rgba(0,0,0,.35);--radius:16px;
+}
+html[data-theme="light"]{
+  --bg:#f4f6f9;--bg2:#ffffff;--card:#ffffff;--card2:#f0f3f8;--line:#dde4ee;
+  --text:#16202e;--muted:#5d6f86;--accent:#d98a00;--up:#d93a37;--down:#148a4c;
+  --chip:#e9eef6;--shadow:0 8px 24px rgba(20,35,60,.10);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Microsoft JhengHei",sans-serif;
+  line-height:1.55;padding-bottom:env(safe-area-inset-bottom)}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:0 16px 48px}
+header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.topin{max-width:1060px;margin:0 auto;padding:calc(10px + env(safe-area-inset-top)) 16px 10px;
+  display:flex;align-items:center;gap:12px}
+.logo{width:38px;height:38px;border-radius:10px;flex:0 0 auto}
+.top h1{font-size:19px;margin:0;letter-spacing:.02em}
+.top .sub{font-size:12px;color:var(--muted)}
+.spacer{flex:1}
+.iconbtn{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--card);
+  color:var(--text);display:grid;place-items:center;cursor:pointer}
+.iconbtn svg{width:20px;height:20px}
+.banner{display:none;margin:14px 0 0;padding:12px 14px;border-radius:14px;border:1px solid var(--accent);
+  background:color-mix(in srgb,var(--accent) 14%,var(--card));font-size:14px}
+.banner.show{display:flex;gap:10px;align-items:center;justify-content:space-between}
+.banner button{border:0;border-radius:10px;padding:8px 14px;background:var(--accent);color:#1a1200;
+  font-weight:700;cursor:pointer;flex:0 0 auto}
+.hero{margin-top:18px;background:linear-gradient(150deg,var(--card2),var(--card));
+  border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:var(--shadow)}
+.hero .date{color:var(--muted);font-size:13px}
+.hero h2{font-size:clamp(21px,4.6vw,30px);line-height:1.35;margin:8px 0 12px}
+.tone{display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:999px;
+  background:var(--chip);border:1px solid var(--line);font-weight:700;font-size:14px}
+.tone .dot{width:9px;height:9px;border-radius:50%;background:var(--accent)}
+.tone.up .dot{background:var(--up)} .tone.down .dot{background:var(--down)}
+.tonereason{color:var(--muted);margin:12px 0 0;font-size:15px}
+.count{display:flex;align-items:baseline;gap:12px;margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+.count .n{font-size:56px;font-weight:800;line-height:1;color:var(--accent)}
+.count .t{font-size:18px;font-weight:700}
+.count .s{color:var(--muted);font-size:13px}
+.meta{color:var(--muted);font-size:13px;margin-top:12px}
+.stale{margin-top:14px;padding:11px 14px;border-radius:12px;font-size:14px;
+  border:1px solid var(--up);background:color-mix(in srgb,var(--up) 12%,var(--card))}
+section{margin-top:30px}
+section>h3{font-size:19px;margin:0 0 4px;display:flex;align-items:center;gap:9px}
+section>h3 svg{width:20px;height:20px;color:var(--accent)}
+.secsub{color:var(--muted);font-size:13px;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.ov{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px}
+.ov .lab{font-size:13px;color:var(--muted)}
+.ov .val{font-size:17px;font-weight:700;margin-top:3px;word-break:break-word}
+.ov .chg{font-weight:700;font-size:14px}
+.pos{color:var(--up)} .neg{color:var(--down)}
+.ov .asof{font-size:12px;color:var(--muted);margin-top:6px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+@media(max-width:400px){.cards{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow)}
+.card.avoid{border-color:color-mix(in srgb,var(--down) 55%,var(--line))}
+.card.inwatch{outline:2px solid var(--accent);outline-offset:-2px}
+.cardhead{display:flex;align-items:flex-start;gap:10px}
+.ticker{font-size:13px;font-weight:800;letter-spacing:.06em;color:var(--accent);
+  background:var(--chip);border-radius:8px;padding:3px 8px}
+.cardhead .nm{font-size:20px;font-weight:800;line-height:1.2}
+.cardhead .sec{color:var(--muted);font-size:13px}
+.score{margin-left:auto;text-align:center;flex:0 0 auto}
+.score .v{font-size:26px;font-weight:800;color:var(--accent);line-height:1}
+.score .l{font-size:11px;color:var(--muted)}
+.factors{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 2px}
+.factor{font-size:12px;background:var(--chip);border-radius:999px;padding:3px 9px;color:var(--muted)}
+.factor b{color:var(--text)}
+.kv{margin-top:11px;font-size:14.5px}
+.kv .k{font-weight:800;font-size:13px;letter-spacing:.04em}
+.kv.risk .k{color:var(--down)} .kv.watchp .k{color:var(--accent)}
+.ev{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:13px}
+.ev div{margin-top:5px}
+.ev .src{color:var(--muted)}
+.marks{display:flex;gap:8px;margin-top:14px}
+.marks button{flex:1;padding:9px;border-radius:11px;border:1px solid var(--line);
+  background:var(--card2);color:var(--text);cursor:pointer;font-size:14px}
+.marks button.on{background:var(--accent);color:#1a1200;font-weight:700;border-color:var(--accent)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.tools input[type=search]{flex:1 1 200px;padding:11px 14px;border-radius:12px;border:1px solid var(--line);
+  background:var(--card);color:var(--text);font-size:15px}
+.chip{padding:8px 13px;border-radius:999px;border:1px solid var(--line);background:var(--card);
+  color:var(--muted);cursor:pointer;font-size:14px}
+.chip.on{background:var(--accent);color:#1a1200;font-weight:700;border-color:var(--accent)}
+.news{display:grid;gap:12px}
+.nitem{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.nitem.inwatch{outline:2px solid var(--accent);outline-offset:-2px}
+.nmeta{display:flex;flex-wrap:wrap;gap:7px;align-items:center;font-size:12px;color:var(--muted)}
+.cat{background:var(--chip);color:var(--accent);font-weight:700;border-radius:7px;padding:2px 8px}
+.nitem h4{margin:8px 0 6px;font-size:16.5px;line-height:1.45}
+.nitem p{margin:0;color:var(--muted);font-size:14.5px}
+.tks{margin-top:9px;display:flex;flex-wrap:wrap;gap:6px}
+.tk{font-size:12px;border:1px solid var(--line);border-radius:7px;padding:2px 7px;color:var(--muted);cursor:pointer;background:none}
+.tk.hit{border-color:var(--accent);color:var(--accent);font-weight:700}
+.watchbox{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.watchform{display:flex;gap:8px;flex-wrap:wrap}
+.watchform input{flex:1 1 160px;padding:11px 14px;border-radius:12px;border:1px solid var(--line);
+  background:var(--bg2);color:var(--text);font-size:15px}
+.watchform button{padding:11px 18px;border-radius:12px;border:0;background:var(--accent);
+  color:#1a1200;font-weight:800;cursor:pointer}
+.wlist{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.witem{display:inline-flex;gap:7px;align-items:center;background:var(--chip);
+  border-radius:999px;padding:6px 8px 6px 13px;font-weight:700}
+.witem button{border:0;background:var(--card);color:var(--muted);width:22px;height:22px;
+  border-radius:50%;cursor:pointer;line-height:1}
+.empty{color:var(--muted);font-size:14px}
+.hist{display:flex;flex-wrap:wrap;gap:8px}
+.hbtn{padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);
+  color:var(--text);cursor:pointer;text-align:left;font-size:14px}
+.hbtn.on{border-color:var(--accent);color:var(--accent);font-weight:700}
+.hbtn small{display:block;color:var(--muted)}
+.srcstatus{display:grid;gap:8px}
+.srcrow{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:11px 14px;font-size:14px}
+.srcrow .ok{width:9px;height:9px;border-radius:50%;background:var(--down);flex:0 0 auto}
+.srcrow .bad{background:var(--up)}
+.srcrow .note{color:var(--muted);margin-left:auto;text-align:right}
+.disclaimer{margin-top:34px;padding:16px;border:1px dashed var(--line);border-radius:14px;
+  color:var(--muted);font-size:13px}
+.errbox{margin-top:24px;padding:22px;border:1px solid var(--up);border-radius:16px;background:var(--card)}
+.errbox button{margin-top:12px;padding:10px 18px;border-radius:11px;border:0;background:var(--accent);
+  color:#1a1200;font-weight:800;cursor:pointer}
+.loading{text-align:center;color:var(--muted);padding:60px 0}
+footer{color:var(--muted);font-size:12px;text-align:center;margin-top:36px}
+@media(orientation:landscape) and (max-height:500px){.hero{padding:16px}.count .n{font-size:42px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="topin">
+  <img class="logo" src="icon.svg" alt="">
+  <div><h1>台股晨間新聞</h1><div class="sub">每天早上 7:00 更新</div></div>
+  <div class="spacer"></div>
+  <button class="iconbtn" id="themeBtn" aria-label="切換深淺色">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <button class="iconbtn" id="reloadBtn" aria-label="重新載入簡報">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+  </button>
+</div></header>
+<main class="wrap">
+  <div class="banner" id="updateBanner"><span>有新版本可用</span><button id="updateBtn">立即更新</button></div>
+  <div id="app"><div class="loading">載入今日簡報中…</div></div>
+  <footer>台股晨報 · 資料來源見各則新聞連結 · 版本 <span id="ver"></span></footer>
+</main>
+<script>
+"use strict";
+const APP_VERSION = "2026-12-29.1";
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store = {
+  get(k, d){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
+  set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+};
+let DATA = null;          // currently displayed {briefing,candidates,news}
+let TODAY = null;         // briefing.json content
+let HISTORY = [];         // history.json content
+let viewingDate = null;   // null = today
+let watchlist = store.get("tsm-watchlist", []);
+let marks = store.get("tsm-marks", {});
+let newsFilter = { q:"", cat:"全部", ticker:"" };
+
+function todayTaipei(){
+  return new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+}
+function fmtTime(iso){
+  if(!iso) return "";
+  const d = new Date(iso); if(isNaN(d)) return iso;
+  return new Intl.DateTimeFormat("zh-TW",{timeZone:"Asia/Taipei",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false}).format(d);
+}
+function fmtDate(ds){
+  const d = new Date(ds + "T00:00:00+08:00"); if(isNaN(d)) return ds;
+  return new Intl.DateTimeFormat("zh-TW",{timeZone:"Asia/Taipei",year:"numeric",month:"long",day:"numeric",weekday:"short"}).format(d);
+}
+const ICONS = {
+  globe:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>',
+  eye:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>',
+  shield:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="M12 8v4M12 15.5v.5"/></svg>',
+  news:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h13v14H6a2 2 0 0 1-2-2V5z"/><path d="M17 8h2a1 1 0 0 1 1 1v8a2 2 0 0 1-2 2"/><path d="M7 9h7M7 13h7M7 17h4"/></svg>',
+  star:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.7l5.9-.9L12 3.5z"/></svg>',
+  clock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>',
+  check:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>'
+};
+
+function render(){
+  const app = $("#app");
+  if(!DATA){ app.innerHTML = '<div class="loading">載入今日簡報中…</div>'; return; }
+  const b = DATA.briefing || {};
+  const cands = DATA.candidates || [];
+  const watch = cands.filter(c => c.kind === "watch");
+  const avoid = cands.filter(c => c.kind === "avoid");
+  const stale = viewingDate === null && b.date && b.date !== todayTaipei();
+  const toneCls = b.tone === "偏多" ? "up" : (b.tone === "偏空" ? "down" : "");
+  let h = "";
+  if(viewingDate) h += '<div class="stale">正在看 ' + esc(fmtDate(viewingDate)) + ' 的歷史簡報。<a href="#" id="backToday">回到最新一期</a></div>';
+  h += '<div class="hero">'
+    + '<div class="date">' + esc(fmtDate(b.date || "")) + (b.marketOpen === false ? ' · 台股休市' : '') + '</div>'
+    + '<h2>' + esc(b.headline || "台股晨間簡報") + '</h2>'
+    + '<span class="tone ' + toneCls + '"><span class="dot"></span>今日基調：' + esc(b.tone || "中性") + '</span>'
+    + (b.toneReason ? '<p class="tonereason">' + esc(b.toneReason) + '</p>' : '')
+    + '<div class="count"><div class="n">' + watch.length + '</div><div><div class="t">今天有 ' + watch.length + ' 個值得關注</div>'
+    + '<div class="s">觀察名單，附催化劑、風險與原文連結</div></div></div>'
+    + '<div class="meta">' + esc(b.coverageLabel || "") + (b.generatedAt ? ' · 產生時間 ' + esc(fmtTime(b.generatedAt)) + '（台北時間）' : '') + '</div>'
+    + (stale ? '<div class="stale">這不是今天的簡報（簡報日期 ' + esc(b.date) + '）。新一期預計下一個早上 7:00 更新；若已過 7:00 仍未更新，請稍後重新整理。</div>' : '')
+    + '</div>';
+
+  if((b.overnight || []).length){
+    h += '<section><h3>' + ICONS.globe + '隔夜重點</h3><p class="secsub">美股、ADR、期貨與匯率等隔夜訊息，數字以來源標示時間為準</p><div class="grid">';
+    for(const o of b.overnight){
+      const chg = o.change ? '<div class="chg ' + (String(o.change).trim().startsWith("-") ? "neg" : "pos") + '">' + esc(o.change) + '</div>' : "";
+      h += '<div class="ov"><div class="lab">' + esc(o.label) + '</div><div class="val">' + esc(o.value) + '</div>' + chg
+        + '<div class="asof">' + (o.asOf ? esc(fmtTime(o.asOf)) + ' · ' : '') + (o.url ? '<a href="' + esc(o.url) + '" target="_blank" rel="noopener">來源</a>' : '') + '</div></div>';
+    }
+    h += '</div></section>';
+  }
+
+  h += '<section><h3>' + ICONS.eye + '值得關注（' + watch.length + '）</h3><p class="secsub">研究方向，不是買賣指令；分數拆解顯示關注理由的組成</p>';
+  h += watch.length ? '<div class="cards">' + watch.map(candCard).join("") + '</div>' : '<p class="empty">今天沒有達到關注門檻的個股。</p>';
+  h += '</section>';
+
+  if(avoid.length){
+    h += '<section><h3>' + ICONS.shield + '避開／留意風險（' + avoid.length + '）</h3><p class="secsub">逆勢弱勢或消息面有疑慮，先釐清再考慮</p>'
+      + '<div class="cards">' + avoid.map(candCard).join("") + '</div></section>';
+  }
+
+  h += newsSection();
+  h += watchSection();
+
+  if(HISTORY.length){
+    h += '<section><h3>' + ICONS.clock + '歷史簡報</h3><p class="secsub">點日期查看當天簡報</p><div class="hist">'
+      + HISTORY.map(e => '<button class="hbtn' + ((viewingDate || (TODAY && TODAY.briefing.date)) === e.date ? " on" : "") + '" data-hist="' + esc(e.date) + '">'
+        + esc(e.date) + '<small>' + esc(e.tone || "") + ' · 關注 ' + esc(e.attentionCount ?? "") + ' 個</small></button>').join("")
+      + '</div></section>';
+  }
+
+  if((b.sourceStatus || []).length){
+    h += '<section><h3>' + ICONS.check + '資料來源狀態</h3><p class="secsub">本次簡報實際取得資料的來源</p><div class="srcstatus">'
+      + b.sourceStatus.map(s => '<div class="srcrow"><span class="ok' + (s.ok ? "" : " bad") + '"></span><span>' + esc(s.name) + '</span><span class="note">' + esc(s.note || "") + '</span></div>').join("")
+      + '</div></section>';
+  }
+
+  h += '<div class="disclaimer">免責說明：本頁內容整理自公開新聞，觀察名單是研究方向，不是買賣指令，也不保證獲利，更不是針對你個人財務狀況的投資建議。新聞可能有誤或已過時，行動前請點原文連結查證，並自行評估風險。</div>';
+  app.innerHTML = h;
+  bind();
+}
+
+function candCard(c){
+  const inW = watchlist.includes(c.ticker);
+  const mk = marks[(DATA.briefing.date || "") + ":" + c.ticker] || "";
+  const factors = (c.scoreFactors || []).map(f => '<span class="factor">' + esc(f.label) + ' <b>' + esc(f.points) + '</b></span>').join("");
+  const ev = (c.evidence || []).map(e => '<div><span class="src">' + esc(e.source) + '：</span><a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + esc(e.title) + '</a></div>').join("");
+  return '<article class="card' + (c.kind === "avoid" ? " avoid" : "") + (inW ? " inwatch" : "") + '">'
+    + '<div class="cardhead"><div><span class="ticker">' + esc(c.ticker) + '</span>'
+    + '<div class="nm">' + esc(c.name) + (inW ? ' <span class="ticker">自選</span>' : '') + '</div>'
+    + '<div class="sec">' + esc(c.sector || "") + '</div></div>'
+    + '<div class="score"><div class="v">' + esc(c.score ?? "") + '</div><div class="l">關注分數</div></div></div>'
+    + (factors ? '<div class="factors">' + factors + '</div>' : '')
+    + (c.catalyst ? '<div class="kv"><span class="k">催化劑　</span>' + esc(c.catalyst) + '</div>' : '')
+    + (c.why ? '<div class="kv"><span class="k">為什麼值得看　</span>' + esc(c.why) + '</div>' : '')
+    + (c.risks ? '<div class="kv risk"><span class="k">風險　</span>' + esc(c.risks) + '</div>' : '')
+    + (c.watch ? '<div class="kv watchp"><span class="k">今天觀察　</span>' + esc(c.watch) + '</div>' : '')
+    + (ev ? '<div class="ev">' + ev + '</div>' : '')
+    + '<div class="marks"><button data-mark="seen" data-tk="' + esc(c.ticker) + '" class="' + (mk === "seen" ? "on" : "") + '">已看</button>'
+    + '<button data-mark="track" data-tk="' + esc(c.ticker) + '" class="' + (mk === "track" ? "on" : "") + '">追蹤</button></div>'
+    + '</article>';
+}
+
+function newsSection(){
+  const news = DATA.news || [];
+  const cats = ["全部", ...new Set(news.map(n => n.category).filter(Boolean))];
+  const q = newsFilter.q.trim().toLowerCase();
+  const list = news.filter(n => {
+    if(newsFilter.cat !== "全部" && n.category !== newsFilter.cat) return false;
+    if(newsFilter.ticker && !(n.tickers || []).includes(newsFilter.ticker)) return false;
+    if(q && !((n.title + " " + n.summary + " " + (n.tickers || []).join(" ")).toLowerCase().includes(q))) return false;
+    return true;
+  });
+  let h = '<section><h3>' + ICONS.news + '台股新聞總覽（' + list.length + ' / ' + news.length + '）</h3>'
+    + '<p class="secsub">依主題分類，可搜尋關鍵字、代號，或點新聞裡的代號篩選</p>'
+    + '<div class="tools"><input type="search" id="newsQ" placeholder="搜尋關鍵字或股票代號，例如 2330" value="' + esc(newsFilter.q) + '">'
+    + cats.map(c => '<button class="chip' + (newsFilter.cat === c ? " on" : "") + '" data-cat="' + esc(c) + '">' + esc(c) + '</button>').join("")
+    + (newsFilter.ticker ? '<button class="chip on" id="clearTicker">代號 ' + esc(newsFilter.ticker) + ' ×</button>' : '')
+    + '</div><div class="news">';
+  if(!list.length) h += '<p class="empty">沒有符合條件的新聞，換個關鍵字試試。</p>';
+  for(const n of list){
+    const hit = (n.tickers || []).some(t => watchlist.includes(t));
+    h += '<article class="nitem' + (hit ? " inwatch" : "") + '"><div class="nmeta">'
+      + '<span class="cat">' + esc(n.category || "新聞") + '</span><span>' + esc(n.sourceName || "") + '</span>'
+      + '<span>' + esc(n.publishedLabel || "") + '</span>'
+      + (n.sourceCount > 1 ? '<span>' + esc(n.sourceCount) + ' 家來源</span>' : '')
+      + (hit ? '<span class="cat">含自選股</span>' : '') + '</div>'
+      + '<h4><a href="' + esc(n.url) + '" target="_blank" rel="noopener">' + esc(n.title) + '</a></h4>'
+      + '<p>' + esc(n.summary || "") + '</p>'
+      + ((n.tickers || []).length ? '<div class="tks">' + n.tickers.map(t =>
+          '<button class="tk' + (watchlist.includes(t) ? " hit" : "") + '" data-ticker="' + esc(t) + '">' + esc(t) + '</button>').join("") + '</div>' : '')
+      + '</article>';
+  }
+  return h + '</div></section>';
+}
+
+function watchSection(){
+  let h = '<section><h3>' + ICONS.star + '我的自選股</h3><p class="secsub">存在這支手機裡；簡報中出現自選股時會用金框標示</p>'
+    + '<div class="watchbox"><form class="watchform" id="watchForm">'
+    + '<input id="watchInput" inputmode="numeric" placeholder="輸入台股代號，例如 2330" maxlength="6" autocomplete="off">'
+    + '<button type="submit">加入</button></form><div class="wlist">';
+  h += watchlist.length
+    ? watchlist.map(t => '<span class="witem">' + esc(t) + '<button data-unwatch="' + esc(t) + '" aria-label="移除 ' + esc(t) + '">×</button></span>').join("")
+    : '<span class="empty">還沒有自選股，加入後相關新聞和觀察名單會優先標示。</span>';
+  return h + '</div></div></section>';
+}
+
+function bind(){
+  const back = $("#backToday");
+  if(back) back.onclick = e => { e.preventDefault(); viewingDate = null; DATA = TODAY; render(); window.scrollTo({top:0,behavior:"smooth"}); };
+  document.querySelectorAll("[data-hist]").forEach(btn => btn.onclick = () => {
+    const e = HISTORY.find(x => x.date === btn.dataset.hist);
+    if(!e) return;
+    if(TODAY && e.date === TODAY.briefing.date){ viewingDate = null; DATA = TODAY; }
+    else if(e.briefing){ viewingDate = e.date; DATA = e; }
+    else return;
+    render(); window.scrollTo({top:0,behavior:"smooth"});
+  });
+  document.querySelectorAll("[data-mark]").forEach(btn => btn.onclick = () => {
+    const key = (DATA.briefing.date || "") + ":" + btn.dataset.tk;
+    marks[key] = marks[key] === btn.dataset.mark ? "" : btn.dataset.mark;
+    if(!marks[key]) delete marks[key];
+    store.set("tsm-marks", marks); render();
+  });
+  const q = $("#newsQ");
+  if(q) q.oninput = () => { newsFilter.q = q.value; const pos = q.selectionStart; render();
+    const nq = $("#newsQ"); if(nq){ nq.focus(); nq.setSelectionRange(pos, pos); } };
+  document.querySelectorAll("[data-cat]").forEach(btn => btn.onclick = () => { newsFilter.cat = btn.dataset.cat; render(); });
+  document.querySelectorAll("[data-ticker]").forEach(btn => btn.onclick = () => { newsFilter.ticker = btn.dataset.ticker; render(); });
+  const ct = $("#clearTicker");
+  if(ct) ct.onclick = () => { newsFilter.ticker = ""; render(); };
+  const form = $("#watchForm");
+  if(form) form.onsubmit = e => {
+    e.preventDefault();
+    const v = $("#watchInput").value.trim();
+    if(/^\d{4,6}$/.test(v) && !watchlist.includes(v)){ watchlist.push(v); store.set("tsm-watchlist", watchlist); }
+    render();
+  };
+  document.querySelectorAll("[data-unwatch]").forEach(btn => btn.onclick = () => {
+    watchlist = watchlist.filter(t => t !== btn.dataset.unwatch);
+    store.set("tsm-watchlist", watchlist); render();
+  });
+}
+
+async function load(){
+  const bust = "?t=" + Date.now();
+  try{
+    const [br, hr] = await Promise.all([
+      fetch("briefing.json" + bust, {cache:"no-store"}),
+      fetch("history.json" + bust, {cache:"no-store"}).catch(() => null)
+    ]);
+    if(!br.ok) throw new Error("briefing.json HTTP " + br.status);
+    TODAY = await br.json();
+    HISTORY = hr && hr.ok ? await hr.json() : [];
+    if(!Array.isArray(HISTORY)) HISTORY = [];
+    viewingDate = null; DATA = TODAY;
+    render();
+  }catch(err){
+    $("#app").innerHTML = '<div class="errbox"><h3>簡報載入失敗</h3><p>抓不到 briefing.json，可能是網路問題或新一期簡報還沒發布。錯誤：'
+      + esc(err.message) + '</p><button onclick="location.reload()">重新整理</button></div>';
+  }
+}
+
+async function checkUpdate(){
+  try{
+    const r = await fetch("index.html?t=" + Date.now(), {cache:"no-store"});
+    if(!r.ok) return;
+    const txt = await r.text();
+    const m = txt.match(/name="app-version"\s+content="([^"]+)"/);
+    if(m && m[1] !== APP_VERSION) $("#updateBanner").classList.add("show");
+  }catch(e){}
+}
+
+// theme
+const savedTheme = store.get("tsm-theme", "dark");
+document.documentElement.dataset.theme = savedTheme;
+document.querySelector('meta[name="theme-color"]').content = savedTheme === "light" ? "#f4f6f9" : "#0b0f14";
+$("#themeBtn").onclick = () => {
+  const next = document.documentElement.dataset.theme === "light" ? "dark" : "light";
+  document.documentElement.dataset.theme = next;
+  store.set("tsm-theme", next);
+  document.querySelector('meta[name="theme-color"]').content = next === "light" ? "#f4f6f9" : "#0b0f14";
+};
+$("#reloadBtn").onclick = () => load();
+$("#updateBtn").onclick = () => location.reload();
+$("#ver").textContent = APP_VERSION;
+load();
+checkUpdate();
+setInterval(checkUpdate, 30 * 60 * 1000);
+</script>
+</body>
+</html>
