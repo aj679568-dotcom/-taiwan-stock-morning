@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="app-version" content="2026-12-30.1">
+<meta name="app-version" content="2026-12-30.2">
 <title>台股晨間新聞</title>
 <meta name="description" content="每天早上 7:00 台股新聞簡報與值得關注觀察名單">
 <meta name="theme-color" content="#0b0f14">
@@ -178,7 +178,7 @@ footer{color:var(--muted);font-size:12px;text-align:center;margin-top:36px}
 </main>
 <script>
 "use strict";
-const APP_VERSION = "2026-12-30.1";
+const APP_VERSION = "2026-12-30.2";
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const store = {
@@ -231,8 +231,11 @@ function render(){
     + '<h2>' + esc(b.headline || "台股晨間簡報") + '</h2>'
     + '<span class="tone ' + toneCls + '"><span class="dot"></span>今日基調：' + esc(b.tone || "中性") + '</span>'
     + (b.toneReason ? '<p class="tonereason">' + esc(b.toneReason) + '</p>' : '')
-    + '<div class="count"><div class="n">' + watch.length + '</div><div><div class="t">今天有 ' + watch.length + ' 個值得關注</div>'
-    + '<div class="s">觀察名單，附催化劑、風險與原文連結</div></div></div>'
+    + (b.marketOpen === false
+      ? '<div class="count"><div class="n">休</div><div><div class="t">今天台股休市</div>'
+        + '<div class="s">休市版：只整理隔夜國際消息與下一個交易日要注意的事，不給關注名單</div></div></div>'
+      : '<div class="count"><div class="n">' + watch.length + '</div><div><div class="t">今天有 ' + watch.length + ' 個值得關注</div>'
+        + '<div class="s">觀察名單，附催化劑、風險與原文連結</div></div></div>')
     + '<div class="meta">' + esc(b.coverageLabel || "") + (b.generatedAt ? ' · 產生時間 ' + esc(fmtTime(b.generatedAt)) + '（台北時間）' : '') + '</div>'
     + (stale ? '<div class="stale">這不是今天的簡報（簡報日期 ' + esc(b.date) + '）。新一期預計下一個早上 7:00 更新；若已過 7:00 仍未更新，請稍後重新整理。</div>' : '')
     + '</div>';
@@ -247,11 +250,13 @@ function render(){
     h += '</div></section>';
   }
 
-  h += '<section><h3>' + ICONS.eye + '值得關注（' + watch.length + '）</h3><p class="secsub">研究方向，不是買賣指令；分數拆解顯示關注理由的組成</p>';
-  h += watch.length ? '<div class="cards">' + watch.map(candCard).join("") + '</div>' : '<p class="empty">今天沒有達到關注門檻的個股。</p>';
-  h += '</section>';
+  if(b.marketOpen !== false){
+    h += '<section><h3>' + ICONS.eye + '值得關注（' + watch.length + '）</h3><p class="secsub">研究方向，不是買賣指令；分數拆解顯示關注理由的組成</p>';
+    h += watch.length ? '<div class="cards">' + watch.map(candCard).join("") + '</div>' : '<p class="empty">今天沒有達到關注門檻的個股。</p>';
+    h += '</section>';
+  }
 
-  if(avoid.length){
+  if(b.marketOpen !== false && avoid.length){
     h += '<section><h3>' + ICONS.shield + '避開／留意風險（' + avoid.length + '）</h3><p class="secsub">逆勢弱勢或消息面有疑慮，先釐清再考慮</p>'
       + '<div class="cards">' + avoid.map(candCard).join("") + '</div></section>';
   }
