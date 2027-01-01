@@ -1,82 +1,89 @@
 {
   "briefing": {
-    "coverageLabel": "涵蓋前一晚至 2026-12-31 06:56 的公開新聞",
-    "date": "2026-12-31",
-    "generatedAt": "2026-12-30T22:58:50.869Z",
-    "headline": "台股昨量縮收復3萬9點後，封關日面臨隔夜美股與費半回落、外資轉賣壓力，台積電與資安股成新聞焦點。",
-    "holidayName": "",
-    "marketOpen": true,
-    "nextTradingDay": "",
+    "coverageLabel": "休市版 · 涵蓋休市期間至 2027-01-01 06:56 的公開新聞",
+    "date": "2027-01-01",
+    "generatedAt": "2026-12-31T23:01:02.825Z",
+    "headline": "元旦休市、1月4日恢復交易：2026年封關收38,835.27點，隔夜美股與台積電ADR走弱、油金上漲",
+    "holidayName": "中華民國開國紀念日",
+    "marketOpen": false,
+    "nextTradingDay": "2027-01-04",
     "overnight": [
       {
-        "asOf": "2026-12-30T22:55:07.000Z",
-        "change": "-0.35%",
+        "asOf": "2026-12-31T22:54:09.000Z",
+        "change": "-0.67%",
         "label": "台積電 ADR (TSM)",
         "url": "https://finnhub.io/?q=%22TSM%22",
-        "value": "341.38 USD"
+        "value": "339.09 USD"
       },
       {
-        "asOf": "2026-12-30T22:56:08.000Z",
-        "change": "-1.54%",
+        "asOf": "2026-12-31T22:54:09.000Z",
+        "change": "-1.56%",
         "label": "費半 ETF (SOXX)",
         "url": "https://finnhub.io/?q=%22SOXX%22",
-        "value": "137.82 USD"
+        "value": "135.67 USD"
       },
       {
-        "asOf": "2026-12-30T22:55:07.000Z",
-        "change": "-0.75%",
+        "asOf": "2026-12-31T22:55:09.000Z",
+        "change": "-1.06%",
         "label": "那斯達克100 ETF (QQQ)",
         "url": "https://finnhub.io/?q=%22QQQ%22",
-        "value": "669.63 USD"
+        "value": "662.52 USD"
       },
       {
-        "asOf": "2026-12-30T22:55:07.000Z",
-        "change": "-0.90%",
+        "asOf": "2026-12-31T22:55:09.000Z",
+        "change": "-0.85%",
         "label": "S&P 500 ETF (SPY)",
         "url": "https://finnhub.io/?q=%22SPY%22",
-        "value": "729.61 USD"
+        "value": "723.41 USD"
       },
       {
-        "asOf": "2026-12-30T22:55:07.000Z",
-        "change": "-0.62%",
+        "asOf": "2026-12-31T22:55:09.000Z",
+        "change": "+1.44%",
         "label": "黃金 ETF (GLD)",
         "url": "https://finnhub.io/?q=%22GLD%22",
-        "value": "322.23 USD"
+        "value": "326.88 USD"
       },
       {
-        "asOf": "2026-12-30T22:55:07.000Z",
-        "change": "-2.12%",
+        "asOf": "2026-12-31T22:55:09.000Z",
+        "change": "+4.56%",
         "label": "原油 ETF (USO)",
         "url": "https://finnhub.io/?q=%22USO%22",
-        "value": "130.31 USD"
+        "value": "136.25 USD"
       },
       {
         "asOf": "",
         "change": "",
-        "label": "美股ETF",
+        "label": "美股ETF與台積電ADR",
         "url": null,
-        "value": "隔夜行情顯示SOXX跌1.54%至137.82美元，QQQ跌0.75%至669.63美元，SPY跌0.90%至729.61美元。"
+        "value": "隔夜行情顯示台積電ADR報339.09美元、跌0.67%，費半ETF SOXX跌1.56%，QQQ跌1.06%，SPY跌0.85%。"
       },
       {
         "asOf": "",
         "change": "",
-        "label": "台積電ADR",
-        "url": null,
-        "value": "台積電ADR（TSM）報341.38美元，下跌0.35%，跌幅小於SOXX。"
+        "label": "聯準會會議紀要",
+        "url": "https://www.163.com/dy/article/LFF67O6005198UNI.html",
+        "value": "週三美股三大指數齊跌，聯準會12月會議紀要釋出偏鷹訊號，科技股普遍走軟。"
+      },
+      {
+        "asOf": "",
+        "change": "",
+        "label": "油金與地緣消息",
+        "url": "https://www.zaobao.com.sg/finance/world/story20261231-10229748",
+        "value": "週四美股盤前，伊朗與沙烏地相關地緣消息推升布蘭特及WTI原油期貨逾4%；隔夜行情中原油ETF USO漲4.56%、黃金ETF GLD漲1.44%。"
       },
       {
         "asOf": "",
         "change": "",
         "label": "台指期夜盤",
-        "url": "https://www.chinatimes.com/realtimenews/20261230004880-260410",
-        "value": "30日晚間報導指出，台指期夜盤一度上探39358點，隨後隨費半走低翻黑下探38814點、失守39K；市場同時等待聯準會12月會議紀要，AI投資、利率與地緣政治擔憂限制風險偏好。"
+        "url": "https://news.tvbs.com.tw/money/4071579",
+        "value": "12月31日台指期夜盤交易至1月1日凌晨5時，成交歸屬下一交易日1月4日；1月1日台股休市。"
       },
       {
         "asOf": "",
         "change": "",
-        "label": "油金ETF",
-        "url": null,
-        "value": "黃金ETF（GLD）跌0.62%至322.23美元，原油ETF（USO）跌2.12%至130.31美元。"
+        "label": "出口管制法案時程",
+        "url": "https://www.gvm.com.tw/article/140425",
+        "value": "遠見報導，美國《2026年出口管制現代化法案》將於台北時間1月2日下午自動生效，落在台股1月4日恢復交易之前，半導體法遵與海外布局成為休市期間的後續焦點。"
       }
     ],
     "sourceStatus": [
@@ -87,12 +94,12 @@
       },
       {
         "name": "新聞搜尋（中央社、經濟日報等）",
-        "note": "6/6 組查詢成功，共 21 篇",
+        "note": "6/6 組查詢成功，共 24 篇",
         "ok": true
       },
       {
         "name": "證交所 TWSE 公告",
-        "note": "取得 12 則",
+        "note": "取得 0 則",
         "ok": true
       },
       {
@@ -101,456 +108,162 @@
         "ok": true
       }
     ],
-    "tone": "偏空",
-    "toneReason": "隔夜SOXX跌1.54%、SPY跌0.90%、QQQ跌0.75%，台積電ADR跌0.35%；台股30日雖收復39000點，但成交值僅4584.11億元、外資終結連四買轉賣超164.41億元，外資台指期未平倉淨空單達104552口，30日晚夜盤一度失守39K，顯示今日開盤氣氛偏謹慎，資安股強勢與大摩台積電報告為主要支撐題材。"
+    "tone": "休市",
+    "toneReason": "今日（2027年1月1日）台股因中華民國開國紀念日休市，下一交易日為2027年1月4日。休市期間氣氛偏空：封關日外資賣超214.71億元，隔夜台積電ADR跌0.67%、SOXX跌1.56%、SPY跌0.85%，聯準會12月會議紀要偏鷹，且地緣消息推升油價，原油與黃金ETF同步上漲；美國出口管制法案預計1月2日自動生效，也使半導體政策面成為1月4日恢復交易前的焦點。"
   },
-  "candidates": [
-    {
-      "catalyst": "30日由黑翻紅收2175元、上漲1.64%，三大法人合計買超1622張；大摩報告討論2027年先進製程調價5%至10%、EUV訂單翻倍及法說會前問題，隔夜ADR則跌0.35%。",
-      "evidence": [
-        {
-          "source": "www.cna.com.tw",
-          "title": "台股收復39000點　台積電撐盤、資安股多檔漲停 | 證券 | 中央社 CNA",
-          "url": "https://www.cna.com.tw/news/aie/202612300154.aspx"
-        },
-        {
-          "source": "www.ctee.com.tw",
-          "title": "台積電反彈近11％還便宜？大摩最樂觀上看3,720元 法說會前拋4大提問 - 證券 - 工商時報",
-          "url": "https://www.ctee.com.tw/news/20261230701334-430201"
-        },
-        {
-          "source": "news.cnyes.com",
-          "title": "台股量能不繼 外資終結連4買轉賣超164億元三大法人齊買這兩檔 | 鉅亨網",
-          "url": "https://news.cnyes.com/news/id/6709258"
-        }
-      ],
-      "kind": "watch",
-      "name": "台積電",
-      "risks": "新聞同時提到大盤量縮、外資整體轉賣、SOXX隔夜跌1.54%，且股價自低點反彈近11%後估值成為報告討論問題。",
-      "score": 92,
-      "scoreFactors": [
-        {
-          "label": "新聞強度",
-          "points": 35
-        },
-        {
-          "label": "來源家數",
-          "points": 25
-        },
-        {
-          "label": "族群熱度",
-          "points": 17
-        },
-        {
-          "label": "法人動向",
-          "points": 15
-        }
-      ],
-      "sector": "半導體晶圓代工",
-      "ticker": "2330",
-      "watch": "留意今日量價與法人買賣超後續報導，以及法說會、先進製程報價與AI資本支出相關公告或外資報告更新。",
-      "why": "台積電同時是30日撐盤權值股、外資報告與隔夜ADR的新聞主角，報導家數與族群連動性最高。"
-    },
-    {
-      "catalyst": "全景軟體30日隨資安族群收漲停250.5元，但盤前要聞指出其自31日起列處置股至2027年1月7日，處置期間採2分鐘撮合。",
-      "evidence": [
-        {
-          "source": "www.cna.com.tw",
-          "title": "台股收復39000點　台積電撐盤、資安股多檔漲停 | 證券 | 中央社 CNA",
-          "url": "https://www.cna.com.tw/news/aie/202612300154.aspx"
-        },
-        {
-          "source": "news.cnyes.com",
-          "title": "〈台股盤前要聞〉台股量縮外資終結連四買、今起新增兩檔處置股、MLCC明年首季豪約價漲幅分歧 | 鉅亨網",
-          "url": "https://news.cnyes.com/news/id/6709575"
-        }
-      ],
-      "kind": "avoid",
-      "name": "全景軟體",
-      "risks": "處置期間撮合方式改變，新聞未提供公司基本面新訊息，短線題材熱度與交易限制並存。",
-      "score": 82,
-      "scoreFactors": [
-        {
-          "label": "新聞強度",
-          "points": 32
-        },
-        {
-          "label": "來源家數",
-          "points": 20
-        },
-        {
-          "label": "族群熱度",
-          "points": 18
-        },
-        {
-          "label": "處置影響",
-          "points": 12
-        }
-      ],
-      "sector": "資安軟體",
-      "ticker": "8272",
-      "watch": "留意處置期間的量價報導、公司公告及資安族群是否延續強勢。",
-      "why": "同一公司同時出現族群漲停與處置公告，今日交易制度變化與量價後續最值得留意。"
-    },
-    {
-      "catalyst": "外資30日整體賣超台股之際，買超華南金約1.49萬張居買超榜首；證交所先前統計上週外資買超華南金50.35萬張亦為最多。",
-      "evidence": [
-        {
-          "source": "news.tvbs.com.tw",
-          "title": "外資提款台股164億！砍00406A近20萬張、敲進華南金",
-          "url": "https://news.tvbs.com.tw/money/4072968"
-        },
-        {
-          "source": "news.tvbs.com.tw",
-          "title": "外資屠殺1檔19萬張！78萬股東哭了　投信砍這檔2.3萬張",
-          "url": "https://news.tvbs.com.tw/money/4073049"
-        },
-        {
-          "source": "證交所 TWSE",
-          "title": "上週外資在集中市場買超704.85億元，買超華南金50.35萬張最多，另賣超台塑化9.57萬張最多",
-          "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2bb409f160163"
-        }
-      ],
-      "kind": "watch",
-      "name": "華南金",
-      "risks": "新聞指出外資操作轉趨保守、金融股名列主要調節對象之一，且大盤成交量萎縮，後續法人動向仍可能變化。",
-      "score": 80,
-      "scoreFactors": [
-        {
-          "label": "新聞強度",
-          "points": 28
-        },
-        {
-          "label": "來源家數",
-          "points": 20
-        },
-        {
-          "label": "族群熱度",
-          "points": 14
-        },
-        {
-          "label": "法人動向",
-          "points": 18
-        }
-      ],
-      "sector": "金融",
-      "ticker": "2880",
-      "watch": "留意今日外資與三大法人對華南金及金融族群的買賣超報導，以及公司是否有重大公告。",
-      "why": "華南金在外資調節ETF與部分金融股的報導中呈現相對鮮明的法人買超焦點，且有單日與上週兩組數據可追蹤。"
-    },
-    {
-      "catalyst": "聯發科30日早盤一度跌至3625元，終場翻紅收3720元、上漲1.22%，三大法人合計買超256張。",
-      "evidence": [
-        {
-          "source": "www.cna.com.tw",
-          "title": "台股收復39000點　台積電撐盤、資安股多檔漲停 | 證券 | 中央社 CNA",
-          "url": "https://www.cna.com.tw/news/aie/202612300154.aspx"
-        },
-        {
-          "source": "news.cnyes.com",
-          "title": "台股量能不繼 外資終結連4買轉賣超164億元三大法人齊買這兩檔 | 鉅亨網",
-          "url": "https://news.cnyes.com/news/id/6709258"
-        },
-        {
-          "source": "ec.ltn.com.tw",
-          "title": "台股再見3萬9！台積電、聯發科扮要角 指數收漲301點 - 自由財經",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5687500"
-        }
-      ],
-      "kind": "watch",
-      "name": "聯發科",
-      "risks": "隔夜SOXX與QQQ下跌，外資整體轉賣且台股量能不繼，新聞未提供公司新的基本面訊息。",
-      "score": 76,
-      "scoreFactors": [
-        {
-          "label": "新聞強度",
-          "points": 28
-        },
-        {
-          "label": "來源家數",
-          "points": 20
-        },
-        {
-          "label": "族群熱度",
-          "points": 16
-        },
-        {
-          "label": "法人動向",
-          "points": 12
-        }
-      ],
-      "sector": "IC設計",
-      "ticker": "2454",
-      "watch": "留意今日電子權值股量價、三大法人動向，以及IC設計與AI相關後續新聞。",
-      "why": "聯發科與台積電同為30日尾盤拉抬指數的權值股，法人同步買超使其成為電子權值股報導焦點之一。"
-    },
-    {
-      "catalyst": "證交所公告碩正初上櫃競價拍賣合格標單未達承銷數量，12月31日不辦理開標及後續公開申購相關作業。",
-      "evidence": [
-        {
-          "source": "證交所 TWSE",
-          "title": "碩正(代號：7669)初上櫃採競價拍賣及公開申購方式辦理承銷，因合格標單未達本次競價拍賣之承銷數量，證交所12月31日將不辦理開標及後續公開申購相關作業",
-          "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2c6418a4101ac"
-        }
-      ],
-      "kind": "avoid",
-      "name": "碩正",
-      "risks": "來源未說明後續承銷時程或調整方式，上市櫃進度存在不確定性。",
-      "score": 66,
-      "scoreFactors": [
-        {
-          "label": "新聞強度",
-          "points": 26
-        },
-        {
-          "label": "來源家數",
-          "points": 10
-        },
-        {
-          "label": "事件影響",
-          "points": 20
-        },
-        {
-          "label": "後續可追蹤性",
-          "points": 10
-        }
-      ],
-      "sector": "其他（初上櫃承銷）",
-      "ticker": "7669",
-      "watch": "留意證交所與公司後續公告是否說明新的承銷安排。",
-      "why": "承銷作業因合格標單不足而取消今日開標與後續申購，是明確的公司事件風險訊號。"
-    },
-    {
-      "catalyst": "盤前要聞指出台林自31日起列處置股至2027年1月7日，處置期間採2分鐘撮合交易。",
-      "evidence": [
-        {
-          "source": "news.cnyes.com",
-          "title": "〈台股盤前要聞〉台股量縮外資終結連四買、今起新增兩檔處置股、MLCC明年首季豪約價漲幅分歧 | 鉅亨網",
-          "url": "https://news.cnyes.com/news/id/6709575"
-        }
-      ],
-      "kind": "avoid",
-      "name": "台林",
-      "risks": "來源未提供處置原因、公司基本面或法人動向，資訊相對有限且處置期間交易節奏改變。",
-      "score": 58,
-      "scoreFactors": [
-        {
-          "label": "新聞強度",
-          "points": 22
-        },
-        {
-          "label": "來源家數",
-          "points": 10
-        },
-        {
-          "label": "處置影響",
-          "points": 18
-        },
-        {
-          "label": "後續可追蹤性",
-          "points": 8
-        }
-      ],
-      "sector": "其他（處置股）",
-      "ticker": "5353",
-      "watch": "留意處置期間量價報導及公司是否有進一步公告。",
-      "why": "台林被列入今日新增處置股名單，交易制度變化為其主要新聞焦點。"
-    }
-  ],
+  "candidates": [],
   "news": [
     {
       "category": "其他",
       "publishedLabel": "22 小時前",
-      "sourceCount": 5,
-      "sourceName": "www.cna.com.tw",
-      "summary": "台股30日盤中一度下挫逾400點至38373.31點，隨後在台積電翻紅及資安、網通族群走強帶動下收復39000點，終場上漲301.47點至39075.91點，成交值4584.1億元。安碁資訊、中華資安與全景軟體等資安股收漲停，台積電收2175元、聯發科收3720元。",
-      "tickers": [
-        "2330",
-        "2454",
-        "8272"
-      ],
-      "title": "台股收復39000點　台積電撐盤、資安股多檔漲停 | 證券 | 中央社 CNA",
-      "url": "https://www.cna.com.tw/news/aie/202612300154.aspx"
+      "sourceCount": 6,
+      "sourceName": "news.tvbs.com.tw",
+      "summary": "台股元旦休市1天，連同週末共休3天，1月4日恢復交易；2026年封關指數收38,835.27點，全年上漲9,871.67點、漲幅34.1%。12月31日台指期夜盤交易至1月1日凌晨5時，成交歸屬下一交易日。",
+      "tickers": [],
+      "title": "2027台股元旦休市幾天？1/4開盤、封關交割日與台指期夜盤時間一次看",
+      "url": "https://news.tvbs.com.tw/money/4071579"
     },
     {
       "category": "法人動向",
       "publishedLabel": "22 小時前",
-      "sourceCount": 4,
-      "sourceName": "money.udn.com",
-      "summary": "外資30日賣超164.41億元、終止連續4個交易日買超，投信與自營商分別買超14.92億元與64.05億元，三大法人合計賣超85.44億元。外資賣超以主動中信台灣收益約19.67萬張最多，其次為元大台灣50與永豐金；買超則以華南金約1.49萬張居首。",
+      "sourceCount": 3,
+      "sourceName": "www.cna.com.tw",
+      "summary": "封關日加權指數下跌240.64點收38,835.27點，三大法人合計賣超214.14億元，其中外資賣超214.71億元、投信賣超18.73億元。外資2026年全年在集中市場賣超約3.5兆元，創歷史紀錄；封關日買超前3名為台新新光金、彰銀與永豐金。",
       "tickers": [
-        "0050",
+        "2887",
+        "2801",
         "2890",
-        "2880"
+        "2883",
+        "2885",
+        "2303"
       ],
-      "title": "外資賣超台股164億元終止連4買　減碼ETF金融股 | 市場焦點 | 證券 | 經濟日報",
-      "url": "https://money.udn.com/money/story/5607/9971468"
-    },
-    {
-      "category": "政策/法說/財報",
-      "publishedLabel": "22 小時前",
-      "sourceCount": 1,
-      "sourceName": "news.cnyes.com",
-      "summary": "證交所與櫃買中心公告全景軟體、台林自31日起列處置股至2027年1月7日，處置期間採2分鐘撮合。TrendForce指出2027年第一季MLCC合約價漲幅分歧，從持平至季增逾30%不等，日韓廠新產能最快2028年開出，龍頭業者以控量並優先供應AI與長約客戶為主。",
-      "tickers": [
-        "8272",
-        "5353",
-        "6142"
-      ],
-      "title": "〈台股盤前要聞〉台股量縮外資終結連四買、今起新增兩檔處置股、MLCC明年首季豪約價漲幅分歧 | 鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6709575"
+      "title": "台股封關日外資減碼214億元　全年賣超3.5兆元創紀錄 | 證券 | 中央社 CNA",
+      "url": "https://www.cna.com.tw/news/afe/202612310215.aspx"
     },
     {
       "category": "半導體/AI",
       "publishedLabel": "22 小時前",
       "sourceCount": 1,
-      "sourceName": "www.ctee.com.tw",
-      "summary": "摩根士丹利最新報告指出，雲端服務供應商AI資本支出指引仍強，台積電2027年先進製程價格有望調漲5%至10%，EUV機台訂單可能翻倍，並維持其報告中的評等與3088元目標價。報導同時提到台積電自12月16日盤中低點1960元反彈近11%，估值與法說會前問題成為討論焦點。",
+      "sourceName": "www.cna.com.tw",
+      "summary": "台積電2026年上漲600元至2,150元封關，市值增加15.55兆元，貢獻大盤4,744點。前11月營收達5兆475.23億元、年增45.29%，報導並提到AI先進製程與先進封裝需求，以及2027年全球AI ASIC出貨量可望超越GPU的法人預期。",
       "tickers": [
         "2330"
       ],
-      "title": "台積電反彈近11％還便宜？大摩最樂觀上看3,720元 法說會前拋4大提問 - 證券 - 工商時報",
-      "url": "https://www.ctee.com.tw/news/20261230701334-430201"
+      "title": "台積電今年上漲600元　貢獻大盤4744點 | 證券 | 中央社 CNA",
+      "url": "https://www.cna.com.tw/news/afe/202612310219.aspx"
     },
     {
-      "category": "其他",
+      "category": "半導體/AI",
       "publishedLabel": "22 小時前",
-      "sourceCount": 2,
-      "sourceName": "www.chinatimes.com",
-      "summary": "台指期夜盤30日晚以39178點開出並一度升至39358點，但美股早盤費半翻黑後，夜盤一度下探38814點、跌近400點。報導指出，投資人等待聯準會12月會議紀要，AI投資熱潮、美國利率前景與地緣政治緊張限制風險偏好。",
-      "tickers": [],
-      "title": "快訊》台指期夜盤失守39K 下殺近400點 美股早盤狹幅震盪",
-      "url": "https://www.chinatimes.com/realtimenews/20261230004880-260410"
+      "sourceCount": 1,
+      "sourceName": "www.gvm.com.tw",
+      "summary": "報導回顧台股2026年從28,963.60點出發、10月初盤中最高49,968.92點，封關收38,835.27點，全年漲幅34.08%。美國《2026年出口管制現代化法案》預計於台北時間2027年1月2日下午自動生效，半導體企業在法遵與海外布局上面臨挑戰。",
+      "tickers": [
+        "2330",
+        "2454"
+      ],
+      "title": "經歷2026台股雲霄飛車，台灣半導體國家隊交出哪些成績單？ | 遠見雜誌",
+      "url": "https://www.gvm.com.tw/article/140425"
     },
     {
       "category": "其他",
       "publishedLabel": "22 小時前",
       "sourceCount": 1,
-      "sourceName": "m.esunsec.com.tw",
-      "summary": "統一證券30日盤勢分析指出，台股5日線未跌破前有利短多延續，並回顧29日指數上漲904.10點至38774.44點、成交量5271.72億元。分析提到環球晶表示2027年各尺寸矽晶圓產能幾乎售罄且報價全面調漲，帶動矽晶圓族群多檔漲停，但成交量持續萎縮。",
+      "sourceName": "www.163.com",
+      "summary": "週三美股三大指數齊跌，道瓊跌0.98%、標普500跌0.84%、那斯達克跌0.83%，科技股普遍走軟。聯準會12月會議紀要釋出偏鷹訊號，報導稱有兩名與會者曾認為單次升息50個基點有一定道理。",
       "tickers": [],
-      "title": "統一證券：台股5日線未跌破前，有利短多延續 | 玉山證券. E.SUN Securities",
-      "url": "https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7b486B960F-36B8-4D25-937E-274B65FBCB7B%7d"
+      "title": "隔夜美股 | 三大股指齐跌 网络安全股逆势走高 美联储12月会议纪要再放鹰声 国际油价五连跌",
+      "url": "https://www.163.com/dy/article/LFF67O6005198UNI.html"
+    },
+    {
+      "category": "其他",
+      "publishedLabel": "22 小時前",
+      "sourceCount": 1,
+      "sourceName": "www.zaobao.com.sg",
+      "summary": "週四美股盤前主要指數期貨走低，報導將原因指向美國可能打擊伊朗及胡塞武裝襲擊沙烏地等消息帶來的地緣緊張。布蘭特與WTI原油期貨當時全面上漲逾4%。",
+      "tickers": [],
+      "title": "周四美市盘前走低 聚焦星巴克“2027年食品计划” | 联合早报",
+      "url": "https://www.zaobao.com.sg/finance/world/story20261231-10229748"
+    },
+    {
+      "category": "法人動向",
+      "publishedLabel": "22 小時前",
+      "sourceCount": 1,
+      "sourceName": "www.moneyweekly.com.tw",
+      "summary": "理財周刊指出，12月30日加權指數上漲301.47點中，台積電單日貢獻約280點、占93%，但櫃買指數收黑，呈現漲點高度集中。當日外資大台指期淨空單增至104,552口，台灣VIX為38.08，新台幣兌美元轉貶至33.05元。",
+      "tickers": [
+        "2330"
+      ],
+      "title": "台股重返三萬九千點的虛與實：九成漲點靠台積電獨撐，十萬口外資空單下的資金暗流 - 理財周刊",
+      "url": "https://www.moneyweekly.com.tw/ArticleData/Info/article/275495"
+    },
+    {
+      "category": "其他",
+      "publishedLabel": "12月31日",
+      "sourceCount": 1,
+      "sourceName": "newtalk.tw",
+      "summary": "分析師林漢偉在封關日盤前指出，聯準會鷹派紀要與美股下跌使台指期夜盤重挫720點、跌幅1.84%，台積電ADR當時下跌0.35%。他將聯準會立場、月線與年底作帳列為封關日三大關鍵。",
+      "tickers": [
+        "2330"
+      ],
+      "title": "專家看盤》FED鷹派引爆賣壓！台股封關日三大考驗 月線能守住？ | Newtalk新聞",
+      "url": "https://newtalk.tw/news/view/2026-12-31/1079667"
+    },
+    {
+      "category": "半導體/AI",
+      "publishedLabel": "22 小時前",
+      "sourceCount": 1,
+      "sourceName": "m.cnyes.com",
+      "summary": "台積電以2,150元封關，全年上漲38.7%，市值約55.8兆元、一年增加約15.6兆元。第三季營收1兆4,942.4億元、年增50.9%，毛利率66.4%，每股純益29.43元；2奈米占第三季晶圓銷售金額8%、3奈米占33%。",
+      "tickers": [
+        "2330"
+      ],
+      "title": "〈2026封關〉台積電獲利創高 股價先攻後守年漲38.7% 市值增約15.6兆元",
+      "url": "https://m.cnyes.com/news/id/6710382"
+    },
+    {
+      "category": "其他",
+      "publishedLabel": "1 天前",
+      "sourceCount": 1,
+      "sourceName": "www.growin.ai",
+      "summary": "2027年台股平日休市共19天，首個休市日為1月1日開國紀念日，全年第一個交易日為1月4日。農曆年前最後交易日為2月1日，2月11日為春節後首個交易日。",
+      "tickers": [],
+      "title": "2027 台股休市日有哪些？封關日、開紅盤與全年休市日期一次看",
+      "url": "https://www.growin.ai/zh/my/blog/information/taiwan-stock-market-closing-2027"
+    },
+    {
+      "category": "其他",
+      "publishedLabel": "22 小時前",
+      "sourceCount": 1,
+      "sourceName": "www.growin.ai",
+      "summary": "2027年NYSE與Nasdaq全年有10天全日休市、1天提早收盤，首個休市日同為1月1日元旦。報導對照指出，台股與美股同日休市的日期包括1月1日與12月24日。",
+      "tickers": [],
+      "title": "2027 美股休市日有哪些？全年休市與提早收盤日期，台灣時間一次看",
+      "url": "https://www.growin.ai/zh/my/blog/information/us-stock-market-holidays-2027"
     },
     {
       "category": "政策/法說/財報",
-      "publishedLabel": "4 天前",
+      "publishedLabel": "5 天前",
       "sourceCount": 1,
       "sourceName": "www.ffrich.com",
-      "summary": "彙整指出為升2026年第三季營收7.51億元、毛利率42.1%，布局無人機反制與半導體設備代工；閎暉第三季營收18.68億元、年增203.9%，電池成為最大產品。另整理中工前三季營收184.24億元、淨利5.10億元及2027年四大營運主軸。",
+      "summary": "專區整理12月29日至30日舉行的多場法說會，包括嘉鋼、中台與大江的營運與財務說明。嘉鋼2026年第三季毛利率2%、EPS -5.35元，大江前三季毛利率46.5%、營業利益年增12.9%。",
       "tickers": [
-        "2231",
-        "3311",
-        "2515"
+        "2067",
+        "6923",
+        "8436"
       ],
       "title": "台股法說會與月營收基本面專區：營收、毛利率與 EPS 整理｜富富財經",
       "url": "https://www.ffrich.com/tw-fundamentals-hub/"
     },
     {
-      "category": "其他",
-      "publishedLabel": "2026-12-30",
-      "sourceCount": 1,
-      "sourceName": "證交所 TWSE",
-      "summary": "證交所公告，碩正初上櫃競價拍賣的合格標單未達承銷數量，因此12月31日不辦理開標及後續公開申購相關作業。",
-      "tickers": [
-        "7669"
-      ],
-      "title": "碩正(代號：7669)初上櫃採競價拍賣及公開申購方式辦理承銷，因合格標單未達本次競價拍賣之承銷數量，證交所12月31日將不辦理開標及後續公開申購相關作業",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2c6418a4101ac"
-    },
-    {
-      "category": "其他",
-      "publishedLabel": "2026-12-30",
-      "sourceCount": 1,
-      "sourceName": "證交所 TWSE",
-      "summary": "證交所公告，元澄半導體科技與元鈦科技於12月30日送件申請股票上市。",
-      "tickers": [],
-      "title": "元澄半導體科技(股)公司及元鈦科技(股)公司於115年12月30日送件申請股票上市",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2c62fb08201a7"
-    },
-    {
-      "category": "其他",
-      "publishedLabel": "2026-12-30",
-      "sourceCount": 1,
-      "sourceName": "證交所 TWSE",
-      "summary": "證交所將於2027年1月4日召開上市審議委員會第906次會議，審議政美應用的股票上市申請案。",
-      "tickers": [],
-      "title": "臺灣證券交易所訂於116年1月4日召開有價證券上市審議委員會第906次會議，將審議政美應用(股)公司之申請股票上市案",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2c5ea84a9019e"
-    },
-    {
-      "category": "其他",
-      "publishedLabel": "2026-12-29",
-      "sourceCount": 1,
-      "sourceName": "證交所 TWSE",
-      "summary": "證交所上市審議委員會已審議通過TLC BioSciences Corp.初次申請股票第一上市案。",
-      "tickers": [],
-      "title": "臺灣證券交易所有價證券上市審議委員會審議通過TLC BioSciences Corp.初次申請股票第一上市案",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2c1711cd30190"
-    },
-    {
-      "category": "其他",
-      "publishedLabel": "2026-12-29",
-      "sourceCount": 1,
-      "sourceName": "證交所 TWSE",
-      "summary": "證交所公告，合一生技與震南鐵線於12月29日送件申請股票上市。",
-      "tickers": [],
-      "title": "合一生技(股)公司及震南鐵線(股)公司於115年12月29日送件申請股票上市",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2c14bd5bb018c"
-    },
-    {
-      "category": "其他",
-      "publishedLabel": "2026-12-29",
-      "sourceCount": 1,
-      "sourceName": "證交所 TWSE",
-      "summary": "證交所公告，碩通散熱於12月29日送件申請股票於臺灣創新板上市。",
-      "tickers": [],
-      "title": "碩通散熱(股)公司於115年12月29日送件申請股票於臺灣創新板(tib-創)上市",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2c11bea000188"
-    },
-    {
-      "category": "其他",
-      "publishedLabel": "2026-12-29",
-      "sourceCount": 1,
-      "sourceName": "證交所 TWSE",
-      "summary": "證交所公告，宇越生醫科技於12月29日送件申請股票於臺灣創新板上市。",
-      "tickers": [],
-      "title": "宇越生醫科技(股)公司於115年12月29日送件申請股票於臺灣創新板 (tib-創)上市",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2c11378310183"
-    },
-    {
-      "category": "其他",
-      "publishedLabel": "2026-12-29",
-      "sourceCount": 1,
-      "sourceName": "證交所 TWSE",
-      "summary": "證交所公告，超秦採競價拍賣方式辦理承銷，已於12月29日順利完成。",
-      "tickers": [
-        "8345"
-      ],
-      "title": "超秦(證券代號：8345)採競價拍賣方式辦理承銷，於今(12/29)日順利完成",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2c0e1b67c017f"
-    },
-    {
-      "category": "法人動向",
-      "publishedLabel": "2026-12-28",
-      "sourceCount": 1,
-      "sourceName": "證交所 TWSE",
-      "summary": "證交所統計上週外資在集中市場買超704.85億元，其中買超華南金50.35萬張最多，賣超則以台塑化9.57萬張最多。",
-      "tickers": [
-        "2880"
-      ],
-      "title": "上週外資在集中市場買超704.85億元，買超華南金50.35萬張最多，另賣超台塑化9.57萬張最多",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2bb409f160163"
-    },
-    {
       "category": "政策/法說/財報",
-      "publishedLabel": "2026-12-28",
+      "publishedLabel": "10 天前",
       "sourceCount": 1,
-      "sourceName": "證交所 TWSE",
-      "summary": "證交所公告，2026年下半年度臺灣創新板公司法人說明會已圓滿落幕，活動主題聚焦多元技術與市場拓展。",
+      "sourceName": "n.yam.com",
+      "summary": "12月中旬至少四家上市櫃公司在法說或受訪報導後發布重訊，澄清媒體或法人所載營收、獲利預估並非公司提供的財務預測。報導以輔信、宏齊、正達與巨大為例，指出相關數字應以公開資訊觀測站公告為準。",
       "tickers": [],
-      "title": "「創新引領未來：多元技術與市場拓展之路」115年下半年度臺灣創新板（tib-創）公司法人說明會圓滿落幕",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2bc104e72016b"
+      "title": "法說會一句展望被寫成財測，上市櫃公司接連發重訊澄清 | 蕃新聞",
+      "url": "https://n.yam.com/Article/20261221519753"
     }
   ]
 }
