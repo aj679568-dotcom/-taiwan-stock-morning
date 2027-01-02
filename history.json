@@ -2,6 +2,264 @@
   {
     "attentionCount": 0,
     "briefing": {
+      "coverageLabel": "休市版 · 涵蓋休市期間至 2027-01-02 06:56 的公開新聞",
+      "date": "2027-01-02",
+      "generatedAt": "2027-01-01T22:57:59.177Z",
+      "headline": "台股元旦連假休市至1月4日開盤，隔夜美股與費半走弱、油價急漲，台積電法說與漲價消息成休市期間焦點。",
+      "holidayName": "週末例假日",
+      "marketOpen": false,
+      "nextTradingDay": "2027-01-04",
+      "overnight": [
+        {
+          "asOf": "2027-01-01T22:54:36.000Z",
+          "change": "-0.67%",
+          "label": "台積電 ADR (TSM)",
+          "url": "https://finnhub.io/?q=%22TSM%22",
+          "value": "339.09 USD"
+        },
+        {
+          "asOf": "2027-01-01T22:54:36.000Z",
+          "change": "-1.56%",
+          "label": "費半 ETF (SOXX)",
+          "url": "https://finnhub.io/?q=%22SOXX%22",
+          "value": "135.67 USD"
+        },
+        {
+          "asOf": "2027-01-01T22:55:36.000Z",
+          "change": "-1.06%",
+          "label": "那斯達克100 ETF (QQQ)",
+          "url": "https://finnhub.io/?q=%22QQQ%22",
+          "value": "662.52 USD"
+        },
+        {
+          "asOf": "2027-01-01T22:55:36.000Z",
+          "change": "-0.85%",
+          "label": "S&P 500 ETF (SPY)",
+          "url": "https://finnhub.io/?q=%22SPY%22",
+          "value": "723.41 USD"
+        },
+        {
+          "asOf": "2027-01-01T22:55:36.000Z",
+          "change": "+1.44%",
+          "label": "黃金 ETF (GLD)",
+          "url": "https://finnhub.io/?q=%22GLD%22",
+          "value": "326.88 USD"
+        },
+        {
+          "asOf": "2027-01-01T22:55:36.000Z",
+          "change": "+4.56%",
+          "label": "原油 ETF (USO)",
+          "url": "https://finnhub.io/?q=%22USO%22",
+          "value": "136.25 USD"
+        },
+        {
+          "asOf": "",
+          "change": "",
+          "label": "美股收官走弱",
+          "url": "https://www.163.com/dy/article/LFHVN2R205198UNI.html",
+          "value": "2026年最後一個交易日，道瓊跌0.88%、標普500跌0.90%、那斯達克跌0.96%，三大指數以四連跌收官，報導歸因於關稅、地緣政治與通膨風險升溫。"
+        },
+        {
+          "asOf": "",
+          "change": "",
+          "label": "台積電ADR與費半",
+          "url": null,
+          "value": "隔夜行情顯示台積電ADR（TSM）收339.09美元、跌0.67%，費半ETF（SOXX）跌1.56%，那斯達克100 ETF（QQQ）跌1.06%、S&P 500 ETF（SPY）跌0.85%。"
+        },
+        {
+          "asOf": "",
+          "change": "",
+          "label": "油金上漲",
+          "url": "https://cj.sina.com.cn/articles/view/1715611514/6642277a001017zfq",
+          "value": "原油ETF（USO）漲4.56%、黃金ETF（GLD）漲1.44%；報導另指布蘭特原油漲7.13%至90.33美元，WTI二月合約漲5.91%至80.87美元。"
+        },
+        {
+          "asOf": "",
+          "change": "",
+          "label": "利率與通膨壓力",
+          "url": "https://cj.sina.com.cn/articles/view/1715611514/6642277a001017zfq",
+          "value": "報導指12月FOMC紀要偏鷹派，市場升息預期升溫，10年期美債殖利率升至5.208%，成長股估值面臨壓力。"
+        },
+        {
+          "asOf": "",
+          "change": "",
+          "label": "台指期夜盤歸屬",
+          "url": "https://inews.setn.com/news/1964087",
+          "value": "12月31日台指期夜盤交易至元旦清晨5時，成交量與價格歸屬於1月4日交易時段，元旦白天及晚間不另開盤。"
+        }
+      ],
+      "sourceStatus": [
+        {
+          "name": "證交所休市行事曆",
+          "note": "取得 26 個休市日（涵蓋 2027 年）",
+          "ok": true
+        },
+        {
+          "name": "新聞搜尋（中央社、經濟日報等）",
+          "note": "6/6 組查詢成功，共 19 篇",
+          "ok": true
+        },
+        {
+          "name": "證交所 TWSE 公告",
+          "note": "取得 0 則",
+          "ok": true
+        },
+        {
+          "name": "隔夜行情（ADR/美股 ETF）",
+          "note": "取得 6/6 項",
+          "ok": true
+        }
+      ],
+      "tone": "休市",
+      "toneReason": "今日（1月2日週六）台股因週末例假日休市，下一交易日為1月4日（週一）。休市期間全球消息偏向謹慎：美股三大指數四連跌收官2026年，費半ETF與台積電ADR同步走弱，油價與通膨、升息預期升溫又推高避險情緒；台積電法說、資本支出與先進製程漲價消息則提供部分支撐，整體氣氛歸納為偏空。"
+    },
+    "candidates": [],
+    "date": "2027-01-02",
+    "headline": "台股元旦連假休市至1月4日開盤，隔夜美股與費半走弱、油價急漲，台積電法說與漲價消息成休市期間焦點。",
+    "news": [
+      {
+        "category": "其他",
+        "publishedLabel": "1 天前",
+        "sourceCount": 4,
+        "sourceName": "news.tvbs.com.tw",
+        "summary": "台股元旦休市1天並連同週末共休3天，1月4日恢復交易；2026年封關收在38,835.27點，全年上漲34.1%，但第四季曾因AI泡沫疑慮自高點明顯回檔。",
+        "tickers": [],
+        "title": "2027台股元旦休市幾天？1/4開盤、封關交割日與台指期夜盤時間一次看",
+        "url": "https://news.tvbs.com.tw/money/4071579"
+      },
+      {
+        "category": "其他",
+        "publishedLabel": "22 小時前",
+        "sourceCount": 2,
+        "sourceName": "www.163.com",
+        "summary": "美股三大指數在2026年最後一個交易日同步下跌並呈四連跌，能源成為標普500少數上漲板塊；銅價與布蘭特原油則因關稅及地緣政治消息大幅上漲。",
+        "tickers": [],
+        "title": "隔夜美股 | 通胀猛兽扼杀“圣诞行情”? 三大股指四连跌收官2026 美铜狂飙10% 布油暴涨7%",
+        "url": "https://www.163.com/dy/article/LFHVN2R205198UNI.html"
+      },
+      {
+        "category": "半導體/AI",
+        "publishedLabel": "22 小時前",
+        "sourceCount": 1,
+        "sourceName": "www.ctee.com.tw",
+        "summary": "台積電1月14日法說會將聚焦首季展望、資本支出、AI需求與先進製程及封裝擴產，法人預期2027年資本支出可能突破800億美元。封關日亞翔、友威科等13檔半導體供應鏈個股同步走強。",
+        "tickers": [
+          "2330",
+          "6139",
+          "3580"
+        ],
+        "title": "台積電元月法說會聚焦四重點 法人看好資本支出擴大 亞翔等13檔設備股先點火",
+        "url": "https://www.ctee.com.tw/news/20270101700205-430201"
+      },
+      {
+        "category": "半導體/AI",
+        "publishedLabel": "22 小時前",
+        "sourceCount": 1,
+        "sourceName": "www.cna.com.tw",
+        "summary": "報導傳出台積電今年第一季先進製程價格可能調漲5%至10%，專家認為手機與手機晶片廠利潤壓力將加劇。AI客戶因算力競爭與毛利率較高，對漲價的承受度相對較高。",
+        "tickers": [
+          "2330"
+        ],
+        "title": "台積電傳調漲先進製程價格　手機晶片廠壓力恐加劇 | 產經 | 中央社 CNA",
+        "url": "https://www.cna.com.tw/news/afe/202701010115.aspx"
+      },
+      {
+        "category": "法人動向",
+        "publishedLabel": "1 天前",
+        "sourceCount": 1,
+        "sourceName": "news.tvbs.com.tw",
+        "summary": "摩根士丹利在台積電法說會前出具報告，維持「優於大盤」評等並給出3,088元目標價，預估2027年美元營收年增有望達38%、毛利率66%至68%。報告並指出先進製程仍有5%至10%漲價空間。",
+        "tickers": [
+          "2330"
+        ],
+        "title": "台積電法說倒數！大摩喊目標價3088元、明年營收暴衝38％",
+        "url": "https://news.tvbs.com.tw/money/4073210"
+      },
+      {
+        "category": "法人動向",
+        "publishedLabel": "22 小時前",
+        "sourceCount": 1,
+        "sourceName": "wantrich.chinatimes.com",
+        "summary": "台股自10月高點回落後，扣除ETF的融資餘額兩個月減少34.5%，融資維持率一度降至119.5%，顯示槓桿部位明顯出清。報導指出電子零組件融資風險縮小，網通股有法人承接，資訊服務股則逆勢走強。",
+        "tickers": [],
+        "title": "台燿、欣興補跌與資安股成黑馬早可知！台股跌深兩個月籌碼總體檢，誰在接手 - 上市櫃 - 旺得富理財網",
+        "url": "https://wantrich.chinatimes.com/news/20270101900008-420101?utm_source=relatedreading&utm_medium=internal&utm_campaign=auto&utm_content=4"
+      },
+      {
+        "category": "法人動向",
+        "publishedLabel": "22 小時前",
+        "sourceCount": 1,
+        "sourceName": "www.moneylink.com.tw",
+        "summary": "上週法人機構上櫃買超名單中，新漢合計買超1,796千股居前，頎邦1,689千股、碩禾1,626千股、廣積1,579千股與系統電1,485千股亦名列前段。",
+        "tickers": [],
+        "title": "《上週法人機構上櫃買超前20名2-2》新漢(1,796)、頎邦(1,689)_富聯網",
+        "url": "https://www.moneylink.com.tw/RealtimeNews/NewsContent.aspx?SN=6407783001&PU=2002"
+      },
+      {
+        "category": "其他",
+        "publishedLabel": "22 小時前",
+        "sourceCount": 1,
+        "sourceName": "vocus.cc",
+        "summary": "最近交易日12月31日加權指數下跌0.62%至38,835點，上市成交金額5,482億元；三大法人中，外資賣超223.5億元、投信買超47.6億元、自營商賣超28.3億元。外資買超最多為長榮、賣超最多為台積電，投信買超最多為群聯。",
+        "tickers": [
+          "2330",
+          "2603",
+          "8299"
+        ],
+        "title": "台股日報 2026-12-31｜雞給狼的爹的沙龍",
+        "url": "https://vocus.cc/article/6b374ea1fd89780001ffb96b"
+      },
+      {
+        "category": "電子",
+        "publishedLabel": "2026-12-30",
+        "sourceCount": 1,
+        "sourceName": "agora0.github.io",
+        "summary": "12月30日台股盤中一度下跌逾400點，之後在台積電翻紅及資安、網通族群走強帶動下收漲301.47點至39,075.91點。安碁資訊、中華資安與全景軟體等資安股收漲停，合勤控亦大幅上漲。",
+        "tickers": [
+          "2330"
+        ],
+        "title": "台股收復39000點 台積電撐盤、資安股多檔漲停 | 零新聞",
+        "url": "https://agora0.github.io/news/cna/2026/12/30/CNA-%E5%8F%B0%E8%82%A1%E6%94%B6%E5%BE%A939000%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%92%90%E7%9B%A4-%E8%B3%87%E5%AE%89%E8%82%A1%E5%A4%9A%E6%AA%94%E6%BC%B2%E5%81%9C.html"
+      },
+      {
+        "category": "政策/法說/財報",
+        "publishedLabel": "6 天前",
+        "sourceCount": 1,
+        "sourceName": "www.ffrich.com",
+        "summary": "法說會整理提到生展2026年前三季營收15.68億元、EPS 6.16元，並將集中資源推廣明星原料；六福2026年第三季營收16.59億元、年增2.4%，每股虧損0.50元。",
+        "tickers": [
+          "8279",
+          "2705"
+        ],
+        "title": "台股法說會與月營收基本面專區：營收、毛利率與 EPS 整理｜富富財經",
+        "url": "https://www.ffrich.com/tw-fundamentals-hub/"
+      },
+      {
+        "category": "其他",
+        "publishedLabel": "1 天前",
+        "sourceCount": 1,
+        "sourceName": "inews.setn.com",
+        "summary": "2026年12月31日封關日買賣股票的股款，將依T+2於2027年1月5日扣款或入帳。台股元旦連同週末休市3天，1月4日恢復交易，12月31日夜盤則歸屬1月4日交易時段。",
+        "tickers": [],
+        "title": "2026台股今封關　今天買股票要等到1月5日交割 | 三立iNEWS | 三立新聞網 SETN.COM",
+        "url": "https://inews.setn.com/news/1964087"
+      },
+      {
+        "category": "其他",
+        "publishedLabel": "2 天前",
+        "sourceCount": 1,
+        "sourceName": "www.growin.ai",
+        "summary": "2027年台股平日不開盤共19天，全年第一個交易日為1月4日；農曆年前封關日為2月1日，2月2日與3日僅辦理結算交割，2月11日開紅盤。",
+        "tickers": [],
+        "title": "2027 台股休市日有哪些？封關日、開紅盤與全年休市日期一次看",
+        "url": "https://www.growin.ai/zh/my/blog/information/taiwan-stock-market-closing-2027"
+      }
+    ],
+    "tone": "休市"
+  },
+  {
+    "attentionCount": 0,
+    "briefing": {
       "coverageLabel": "休市版 · 涵蓋休市期間至 2027-01-01 06:56 的公開新聞",
       "date": "2027-01-01",
       "generatedAt": "2026-12-31T23:01:02.825Z",
